@@ -3,273 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Doña Blanca Nury: kit de preparación ABP</title>
+<title>Doña Blanca Nury: mi kit para destacar en el ABP</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  color-scheme: light;
-  --paper:#F2F5F3; --surface:#FFFFFF; --ink:#18262A; --ink2:#4A5A5D; --line:#D5DEDA; --soft:#E7EDEA;
-  --pine:#1E5E4E; --pine-deep:#123B33; --oxy:#2E68A8; --mood:#6B4C9A; --ochre:#9A6A0E; --slate:#4F6470; --alert:#B5361F; --ok:#2F7D4F;
-  --accent:var(--pine);
-  --serif:"Literata", Georgia, "Times New Roman", serif;
-  --sans:"Bricolage Grotesque", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme:light;
+  --paper:#F3F5F1; --paper2:#EBEFEA; --surface:#FFFFFF; --ink:#16241F; --ink2:#4B5B55; --ink3:#7C8A84; --line:#DCE3DE; --soft:#EEF2EE;
+  --pine:#1D5C4C; --clay:#8A4B6E; --coral:#C2532F; --oxy:#2B66A6; --mood:#6A4B99; --ochre:#99690C; --slate:#4C6270; --alert:#B5361F; --ok:#2E7D4E; --gold:#E3AE45;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"Bricolage Grotesque","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r-lg:22px; --r-md:14px; --r-sm:10px;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme: dark;
-    --paper:#0F1715; --surface:#16211E; --ink:#E4ECE8; --ink2:#A6B6B1; --line:#2A3833; --soft:#1C2A26;
-    --pine:#5DB59A; --pine-deep:#0B201B; --oxy:#7FB0E6; --mood:#B79BE0; --ochre:#E0B356; --slate:#9DB2BD; --alert:#F08A70; --ok:#6CC58F;
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme: dark;
-  --paper:#0F1715; --surface:#16211E; --ink:#E4ECE8; --ink2:#A6B6B1; --line:#2A3833; --soft:#1C2A26;
-  --pine:#5DB59A; --pine-deep:#0B201B; --oxy:#7FB0E6; --mood:#B79BE0; --ochre:#E0B356; --slate:#9DB2BD; --alert:#F08A70; --ok:#6CC58F;
-}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0E1513;--paper2:#121B18;--surface:#17221E;--ink:#E6EEEA;--ink2:#A9B9B2;--ink3:#7E8F88;--line:#283632;--soft:#1C2925;--pine:#63BB9F;--clay:#DC9DC2;--coral:#F09372;--oxy:#86B6EA;--mood:#BBA0E4;--ochre:#E5B75A;--slate:#A0B5C0;--alert:#F28C72;--ok:#70C892}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0E1513;--paper2:#121B18;--surface:#17221E;--ink:#E6EEEA;--ink2:#A9B9B2;--ink3:#7E8F88;--line:#283632;--soft:#1C2925;--pine:#63BB9F;--clay:#DC9DC2;--coral:#F09372;--oxy:#86B6EA;--mood:#BBA0E4;--ochre:#E5B75A;--slate:#A0B5C0;--alert:#F28C72;--ok:#70C892}
+.pine{--pc:var(--pine)}.clay{--pc:var(--clay)}.coral{--pc:var(--coral)}.oxy{--pc:var(--oxy)}.mood{--pc:var(--mood)}.ochre{--pc:var(--ochre)}.slate{--pc:var(--slate)}
 *{box-sizing:border-box}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.68;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)}
-:focus-visible{outline:3px solid var(--oxy);outline-offset:2px;border-radius:4px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17.5px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--pc,var(--pine));text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--oxy);outline-offset:2px;border-radius:6px}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic.big{width:30px;height:30px}.ic.op{width:40px;height:40px;stroke-width:1.5}
+.readbar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:50}
 
 /* ---------- Portada ---------- */
-.hero{position:relative;overflow:hidden;background:#123B33;color:#EAF2EE;padding:56px 24px 64px}
-.hero .topo{position:absolute;inset:0;width:100%;height:100%;opacity:.22;pointer-events:none}
-.hero .topo path{fill:none;stroke:#9FD3C1;stroke-width:1.1}
-.hero-in{position:relative;width:100%;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:end}
-.kicker{font-family:var(--sans);font-size:15px;color:#A9CFC2;margin:0 0 18px}
-.hero h1{font-family:var(--sans);font-weight:800;font-size:clamp(46px,7.2vw,96px);line-height:.92;letter-spacing:-.035em;margin:0 0 22px}
-.hero .lede{font-family:var(--sans);font-size:19px;line-height:1.45;color:#CFE4DC;max-width:34ch;margin:0 0 34px}
-.hero blockquote{margin:0;padding:0 0 0 22px;border-left:3px solid #E8B44A;font-style:italic;font-size:clamp(20px,2.3vw,27px);line-height:1.4;max-width:30ch;color:#F5F1E6}
-.hero blockquote cite{display:block;font-style:normal;font-family:var(--sans);font-size:14px;color:#A9CFC2;margin-top:12px}
-.monitor{background:#0B2620;border:1px solid #2C5A4F;border-radius:18px;padding:22px 22px 18px;font-family:var(--sans)}
-.monitor h2{margin:0 0 14px;font-size:14px;font-weight:600;color:#8FBDAE}
+.hero{position:relative;overflow:hidden;background:#11372F;color:#ECF4F0;padding:64px 28px 120px}
+.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.24}
+.topo path{fill:none;stroke:#A6DBC8;stroke-width:1.1}
+.hero-in{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center}
+.kicker{font:500 15px/1.4 var(--sans);color:#A9D2C3;margin:0 0 20px}
+.hero h1{font:800 clamp(52px,8vw,112px)/.9 var(--sans);letter-spacing:-.04em;margin:0 0 26px;color:#F4FAF6}
+.lede{font:400 20px/1.5 var(--sans);color:#CFE5DC;max-width:36ch;margin:0 0 34px}
+.hero blockquote{margin:0;padding:4px 0 4px 24px;border-left:3px solid var(--gold);font:italic 400 clamp(21px,2.3vw,28px)/1.4 var(--serif);color:#F7F2E5;max-width:30ch}
+.hero blockquote cite{display:block;font:500 14px var(--sans);font-style:normal;color:#A9D2C3;margin-top:14px}
+.panel{background:#0A2620;border:1px solid #275448;border-radius:var(--r-lg);padding:24px;font-family:var(--sans)}
+.panel h2{font:600 14px var(--sans);color:#8FC0AE;margin:0 0 16px}
 .vitals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.vital{background:#10322A;border-radius:12px;padding:12px 14px}
-.vital .v{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.05;color:#EAF2EE}
-.vital .v small{font-size:14px;font-weight:600;color:#8FBDAE;margin-left:4px}
-.vital .l{font-size:13px;color:#8FBDAE}
-.vital.warn{background:#3A2412}.vital.warn .v{color:#F4B860}.vital.warn .l{color:#E7B98A}
-.ecg{display:block;width:100%;height:46px;margin-top:12px}
-.ecg path{fill:none;stroke:#5FD3A8;stroke-width:2}
-.monitor .note{font-size:13px;color:#8FBDAE;margin:10px 0 0}
+.vital{background:#0F3129;border-radius:var(--r-md);padding:14px 16px}
+.vital .v{font:700 36px/1 var(--sans);letter-spacing:-.02em;color:#ECF4F0}
+.vital .v small{font:600 14px var(--sans);color:#8FC0AE;margin-left:4px}
+.vital .l{font-size:13px;color:#8FC0AE;margin-top:6px;line-height:1.3}
+.vital.warn{background:#3B2311}.vital.warn .v{color:#F6BB63}.vital.warn .l{color:#E8BC8E}
+.ecg{display:block;width:100%;height:50px;margin:14px 0 4px}
+.ecg path{fill:none;stroke:#62D6AB;stroke-width:2;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.panel .note{font-size:13.5px;color:#9CC7B7;margin:8px 0 0;line-height:1.45}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ecg path{animation:none;stroke-dashoffset:0}*{transition:none!important}}
 
-/* ---------- Franja de sesiones ---------- */
-.sessions{max-width:1180px;margin:-30px auto 0;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0 24px}
-.session{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;font-family:var(--sans)}
-.session .n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--pine);color:#fff;font-weight:800;font-size:20px}
-.session b{display:block;font-size:17px}
-.session span{color:var(--ink2);font-size:15px}
+/* ---------- Tablero ---------- */
+.board{position:relative;max-width:1240px;margin:-84px auto 0;padding:0 28px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 26px}
+.box h2{font:700 22px var(--sans);letter-spacing:-.01em;margin:0 0 4px}
+.box .sub{font:400 15px var(--sans);color:var(--ink2);margin:0 0 18px}
+.ses{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.s{border-radius:var(--r-md);background:var(--soft);padding:16px 18px;font-family:var(--sans)}
+.s .when{font-weight:700;font-size:16.5px}
+.s .what{color:var(--ink2);font-size:14.5px;line-height:1.4;margin-top:4px}
+.s .left{display:inline-block;margin-top:10px;font-weight:700;font-size:13px;color:var(--pine);background:var(--surface);border-radius:999px;padding:3px 10px}
+.ringbox{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.ring{width:112px;height:112px}
+.ring circle{fill:none;stroke-width:10}
+.ring .bg{stroke:var(--soft)}.ring .fg{stroke:var(--gold);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .5s}
+.ring text{font:800 26px var(--sans);fill:var(--ink)}
+.ringinfo{font-family:var(--sans);font-size:14.5px;color:var(--ink2);line-height:1.5}
+.ringinfo b{color:var(--ink)}
+.cards{max-width:1240px;margin:20px auto 0;padding:0 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pcard{position:relative;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 20px 18px;transition:border-color .2s,transform .2s}
+.pcard:hover{border-color:var(--pc);transform:translateY(-2px)}
+.pcard .ic{color:var(--pc)}
+.pcard .pnum{position:absolute;top:18px;right:20px;font:800 14px var(--sans);color:var(--ink3)}
+.pcard h3{font:700 18px/1.2 var(--sans);margin:4px 0 0}
+.pcard p{font:400 14px/1.45 var(--sans);color:var(--ink2);margin:0;flex:1}
+.pprog{display:block;height:5px;border-radius:5px;background:var(--soft);overflow:hidden;margin-top:8px}
+.pprog i{display:block;height:100%;width:0;background:var(--pc);border-radius:5px;transition:width .4s}
 
 /* ---------- Estructura ---------- */
-.layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:272px minmax(0,1fr);gap:48px;padding:40px 24px 80px}
-aside.side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start;max-height:calc(100vh - 32px);overflow:auto;font-family:var(--sans);font-size:14.5px;padding-right:6px}
-.progress{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:18px}
-.progress p{margin:0 0 8px;color:var(--ink2);font-size:13.5px}
-.progress strong{color:var(--ink);font-size:20px}
-.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--ochre);border-radius:8px;transition:width .4s}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
-.tools button{font:600 13px var(--sans);color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
-.tools button:hover{border-color:var(--ink2)}
-.navpart{margin:0 0 14px}
-.navhead{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;padding:6px 0}
-.navhead::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--pc)}
-.navpart ul{list-style:none;margin:0;padding:0 0 0 20px;border-left:1px solid var(--line);margin-left:4px}
-.navpart li a{display:block;padding:4px 10px;color:var(--ink2);text-decoration:none;border-radius:8px;line-height:1.35}
-.navpart ul{display:none}.navpart.cur ul{display:block}
-.navpart li a:hover{color:var(--ink);background:var(--soft)}
-.navpart li a.on{color:var(--ink);background:var(--soft);font-weight:600}
-.pine{--pc:var(--pine)} .oxy{--pc:var(--oxy)} .mood{--pc:var(--mood)} .ochre{--pc:var(--ochre)} .slate{--pc:var(--slate)}
-.menu-btn{display:none}
+.layout{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:276px minmax(0,1fr);gap:56px;padding:56px 28px 96px}
+aside.side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 18px);align-self:start;max-height:calc(100vh - 36px);overflow:auto;font-family:var(--sans);font-size:14.5px;padding:2px 6px 2px 2px}
+.qprog{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px;margin-bottom:18px}
+.qprog p{margin:0 0 6px;color:var(--ink2);font-size:13.5px}
+.qprog strong{font-size:22px;color:var(--ink)}
+.bar{height:7px;background:var(--soft);border-radius:7px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;background:var(--ochre);border-radius:7px;transition:width .4s}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tools button{font:600 12.5px var(--sans);color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
+.tools button:hover{border-color:var(--ink3)}
+.navpart{margin:0 0 6px}
+.navhead{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:600;padding:8px 10px;border-radius:var(--r-sm)}
+.navhead:hover{background:var(--soft)}
+.navhead .ic{color:var(--pc)}
+.navhead .mini{grid-column:2;display:block;height:3px;border-radius:3px;background:var(--soft);overflow:hidden}
+.navhead .mini b{display:block;height:100%;width:0;background:var(--pc)}
+.navpart ul{display:none;list-style:none;margin:2px 0 8px 19px;padding:0 0 0 12px;border-left:2px solid color-mix(in srgb,var(--pc) 35%,var(--line))}
+.navpart.cur ul{display:block}
+.navpart.cur .navhead{background:color-mix(in srgb,var(--pc) 10%,transparent)}
+.navpart li a{display:block;padding:4px 10px;color:var(--ink2);text-decoration:none;border-radius:8px;line-height:1.35;font-size:14px}
+.navpart li a:hover{color:var(--ink)}
+.navpart li a.on{color:var(--pc);font-weight:600}
 
 /* ---------- Partes ---------- */
-.part{margin:0 0 72px}
-.parthead{border-top:6px solid var(--pc);padding:22px 0 8px;margin-bottom:8px}
-.parthead h1{font-family:var(--sans);font-weight:800;font-size:clamp(34px,4vw,48px);letter-spacing:-.03em;line-height:1;margin:0 0 8px;color:var(--ink)}
-.parthead p{font-family:var(--sans);color:var(--ink2);margin:0;font-size:17px}
-.prose{max-width:46rem}
-.prose h2{font-family:var(--sans);font-weight:700;font-size:28px;letter-spacing:-.02em;line-height:1.15;margin:52px 0 14px;padding-left:16px;border-left:4px solid var(--pc)}
-.prose h3{font-family:var(--sans);font-weight:600;font-size:20px;letter-spacing:-.01em;margin:32px 0 8px}
-.prose p{margin:0 0 14px}
-.prose ul,.prose ol{padding-left:1.3em;margin:0 0 16px}
-.prose li{margin:0 0 6px}
-.prose li::marker{color:var(--pc)}
+.part{margin:0 0 96px}
+.opener{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;background:color-mix(in srgb,var(--pc) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--pc) 25%,var(--line));border-radius:var(--r-lg);padding:30px 32px;margin-bottom:12px}
+.opnum{font:800 clamp(64px,8vw,104px)/.8 var(--sans);letter-spacing:-.05em;color:var(--pc)}
+.optext .ic{color:var(--pc);margin-bottom:6px}
+.opener h1{font:800 clamp(30px,3.6vw,44px)/1.02 var(--sans);letter-spacing:-.03em;margin:0 0 8px}
+.opener p{font:400 17px/1.45 var(--sans);color:var(--ink2);margin:0}
+.prose{max-width:47rem}
+.prose h2{font:700 30px/1.15 var(--sans);letter-spacing:-.02em;margin:64px 0 16px;display:flex;gap:14px;align-items:baseline}
+.prose h2::before{content:"";flex:none;width:14px;height:14px;border-radius:4px;background:var(--pc);transform:translateY(-3px)}
+.prose h3{font:600 21px/1.25 var(--sans);letter-spacing:-.01em;margin:38px 0 10px}
+.prose p{margin:0 0 15px}
+.prose ul,.prose ol{padding-left:1.35em;margin:0 0 18px}
+.prose li{margin:0 0 7px}
+.prose li::marker{color:var(--pc);font-weight:700}
 .prose strong{font-weight:600}
+.wide{width:min(100%,calc(100vw - 56px))}
+@media (min-width:1180px){.prose .table-wrap,.prose .diagram,.prose [class^="g-"],.prose .marcador,.prose .eval{width:calc(100% + 9rem)}}
 
 /* Tablas */
-.table-wrap{overflow-x:auto;margin:18px 0 22px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
-.prose .table-wrap{width:min(100%,  calc(100vw - 48px))}
-@media (min-width:1100px){.prose .table-wrap{width:calc(100% + 8rem)}}
-table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:14.5px;line-height:1.45}
-th{text-align:left;font-weight:600;background:color-mix(in srgb, var(--pc) 12%, var(--surface));color:var(--ink);padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:bottom}
-td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.table-wrap{overflow-x:auto;margin:20px 0 26px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font:400 14.5px/1.5 var(--sans)}
+th{text-align:left;font-weight:700;background:color-mix(in srgb,var(--pc) 13%,var(--surface));padding:12px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--soft) 55%,var(--surface))}
 tr:last-child td{border-bottom:0}
 td:first-child{font-weight:600}
 
 /* Diagramas */
-.diagram{margin:20px 0 22px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.diagram{margin:22px 0 26px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px}
 .diagram svg{display:block;width:100%;height:auto}
-.prose .diagram{width:min(100%, calc(100vw - 48px))}
-@media (min-width:1100px){.prose .diagram{width:calc(100% + 8rem)}}
-svg .st{font:700 17px var(--sans);fill:var(--ink)}
-svg .sn{font:400 13px var(--sans);fill:var(--ink2)}
-svg .bn{font:700 15px var(--sans);fill:var(--ink)}
-svg .bl{font:400 13px var(--sans);fill:var(--ink2)}
-svg .bl.q{font-style:italic}
+svg .st{font:700 17px var(--sans);fill:var(--ink)} svg .sn{font:400 13px var(--sans);fill:var(--ink2)}
+svg .bn{font:700 15px var(--sans);fill:var(--ink)} svg .bl{font:400 13px var(--sans);fill:var(--ink2)} svg .bl.q{font-style:italic}
 svg .bx rect{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
-svg .bx.resp rect{stroke:var(--oxy);stroke-width:2}
-svg .bx.mood rect{stroke:var(--mood);stroke-width:2}
-svg .bx.int rect{stroke:var(--slate);stroke-width:2}
-svg .bx.soc rect{stroke:var(--ochre);stroke-width:2}
-svg .bx.hot rect{fill:color-mix(in srgb, var(--ochre) 14%, var(--surface));stroke:var(--ochre);stroke-width:2.5}
-svg .hub rect{fill:var(--pine);stroke:none}
-svg .hub .hn{font:700 15px var(--sans);fill:#fff}
-svg .hub .hq{font:italic 400 13px var(--serif);fill:#E4F2EC}
-svg .wire,svg .wire path{fill:none;stroke:var(--ink2);stroke-width:1.5;opacity:.6}
-svg .arrowhead{fill:var(--ink2)}
-svg .pc rect{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
-svg .pc.crit rect{fill:color-mix(in srgb, var(--alert) 9%, var(--surface));stroke:var(--alert);stroke-width:2.5}
-svg .pc .pnum{font:800 22px var(--sans);fill:var(--pc, var(--pine))}
-svg .pc.crit .pnum{fill:var(--alert)}
-svg .pc.plain .pnum{fill:var(--pine)}
-svg .pc .rule{stroke:var(--line)}
-svg .pc .bl{fill:var(--ink)}
-svg .pc .bl.q{fill:var(--ink2)}
-svg .base rect{fill:var(--soft);stroke:var(--line)}
-svg .base text{font:600 14px var(--sans);fill:var(--ink)}
+svg .bx.resp rect{stroke:var(--oxy);stroke-width:2} svg .bx.mood rect{stroke:var(--mood);stroke-width:2} svg .bx.int rect{stroke:var(--slate);stroke-width:2} svg .bx.soc rect{stroke:var(--ochre);stroke-width:2}
+svg .bx.hot rect{fill:color-mix(in srgb,var(--gold) 16%,var(--surface));stroke:var(--ochre);stroke-width:2.5}
+svg .hub rect{fill:var(--pine)} svg .hub .hn{font:700 15px var(--sans);fill:#fff} svg .hub .hq{font:italic 400 13px var(--serif);fill:#E4F2EC}
+svg .wire,svg .wire path{fill:none;stroke:var(--ink3);stroke-width:1.5} svg .arrowhead{fill:var(--ink3)}
+svg .pc rect{fill:var(--surface);stroke:var(--line);stroke-width:1.5} svg .pc.crit rect{fill:color-mix(in srgb,var(--alert) 8%,var(--surface));stroke:var(--alert);stroke-width:2.5}
+svg .pc .pnum{font:800 22px var(--sans);fill:var(--pine)} svg .pc.crit .pnum{fill:var(--alert)} svg .pc .rule{stroke:var(--line)} svg .pc .bl{fill:var(--ink)} svg .pc .bl.q{fill:var(--ink2)}
+svg .base rect{fill:var(--soft);stroke:var(--line)} svg .base text{font:600 14px var(--sans);fill:var(--ink)}
 
 /* Checklists */
-li.task{list-style:none;margin-left:-1.3em}
-li.task label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:6px 0}
-li.task input{appearance:none;flex:none;width:20px;height:20px;margin-top:4px;border:2px solid var(--pc);border-radius:6px;display:grid;place-items:center;background:var(--surface);cursor:pointer}
+li.task{list-style:none;margin-left:-1.35em}
+li.task label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:7px 12px;border-radius:var(--r-sm)}
+li.task label:hover{background:var(--soft)}
+li.task input{appearance:none;flex:none;width:21px;height:21px;margin-top:4px;border:2px solid var(--pc);border-radius:7px;display:grid;place-items:center;background:var(--surface);cursor:pointer}
 li.task input:checked{background:var(--pc)}
-li.task input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
-li.task input:checked + span{color:var(--ink2);text-decoration:line-through;text-decoration-color:var(--line)}
+li.task input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+li.task input:checked+span{color:var(--ink3);text-decoration:line-through}
+
+/* Chips */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{display:inline-block;font:700 12px/1.6 var(--sans);color:var(--pc);background:color-mix(in srgb,var(--pc) 10%,var(--surface));border-radius:999px;padding:1px 10px}
 
 /* Guiones */
-blockquote.line{position:relative;margin:12px 0 12px;padding:14px 18px 12px 20px;background:color-mix(in srgb, var(--pc) 8%, var(--surface));border:1px solid color-mix(in srgb, var(--pc) 30%, var(--line));border-radius:4px 16px 16px 16px}
-blockquote.line p{margin:0;font-size:16.5px}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.chip{font:600 12.5px var(--sans);color:var(--pc);background:var(--surface);border:1px solid color-mix(in srgb, var(--pc) 45%, var(--line));border-radius:999px;padding:2px 10px}
+blockquote.line{position:relative;margin:14px 0;padding:16px 20px 14px 22px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--pc);border-radius:6px var(--r-md) var(--r-md) 6px}
+blockquote.line p{margin:0;font-size:17px;line-height:1.6}
+
+/* Tarjetas */
+.g-types,.g-asks,.g-pearls,.g-products{display:grid;gap:12px;margin:18px 0 28px}
+.g-types{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.g-asks{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.g-pearls{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.g-products{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px 18px 16px;font-family:var(--sans)}
+.card h4{font:700 17px/1.25 var(--sans);margin:0}
+.card p{font-size:14.5px;line-height:1.5;margin:8px 0 0;color:var(--ink2)}
+.type .cardtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.type .chip{flex:none}
+.type .ex{font:italic 400 15px/1.5 var(--serif);color:var(--ink);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
+.ask{position:relative;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:border-color .2s,background .2s}
+.ask input{position:absolute;opacity:0;pointer-events:none}
+.ask .asktext{font:500 15.5px/1.45 var(--sans);color:var(--ink)}
+.ask .askfoot{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:auto}
+.ask .used{margin-left:auto;font:700 12.5px var(--sans);color:var(--ink3);border:1.5px solid var(--line);border-radius:999px;padding:2px 10px}
+.ask:hover{border-color:var(--pc)}
+.ask:has(input:checked){background:color-mix(in srgb,var(--ok) 9%,var(--surface));border-color:var(--ok)}
+.ask:has(input:checked) .used{background:var(--ok);border-color:var(--ok);color:#fff}
+.ask:has(input:focus-visible){outline:3px solid var(--oxy);outline-offset:2px}
+.pearl{position:relative;padding-left:44px}
+.pearl .dot{position:absolute;left:16px;top:21px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#E8E2D2 60%,#CFC6B0)}
+.pearl .pt{font:600 15.5px/1.45 var(--sans);color:var(--ink);margin:0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:12px 0 0;font-size:13.5px;line-height:1.4}
+dt{font-weight:700;color:var(--pc)} dd{margin:0;color:var(--ink2)}
+.product{border-top:4px solid var(--pc)}
+.product .lead{color:var(--ink);font-size:15px}
+
+/* Marcador */
+.marcador{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;margin:16px 0 28px;font-family:var(--sans)}
+.mtabs{display:flex;gap:6px;margin-bottom:14px}
+.mtabs button{font:700 14px var(--sans);border:1px solid var(--line);background:var(--soft);color:var(--ink2);border-radius:999px;padding:7px 16px;cursor:pointer}
+.mtabs button.on{background:var(--pc);border-color:var(--pc);color:#fff}
+.mtabs .mreset{margin-left:auto;background:transparent}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.mbtn{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:2px 10px;text-align:left;background:var(--paper2);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;cursor:pointer;color:var(--ink)}
+.mbtn:hover{border-color:var(--pc)}
+.mbtn:active{transform:scale(.98)}
+.mlabel{font:600 15px/1.3 var(--sans)}
+.mdim{font:700 12px var(--sans);color:var(--pc)}
+.mcount{grid-row:1/3;grid-column:2;align-self:center;font:800 30px var(--sans);color:var(--pc);min-width:36px;text-align:right}
+.mcount.zero{color:var(--ink3)}
+.mmsg{margin:12px 2px 0;font-size:14.5px;color:var(--ink2)}
 
 /* Preguntas */
-details.qa{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
-details.qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 16px;font-family:var(--sans);font-size:16.5px;font-weight:600;line-height:1.35}
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);margin:10px 0;overflow:hidden;transition:border-color .2s}
+details.qa:hover{border-color:color-mix(in srgb,var(--pc) 50%,var(--line))}
+details.qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:15px 18px;font:600 16.5px/1.35 var(--sans)}
 details.qa summary::-webkit-details-marker{display:none}
-.qnum{min-width:44px;height:30px;border-radius:999px;display:grid;place-items:center;background:color-mix(in srgb, var(--pc) 16%, var(--surface));color:var(--pc);font-size:13.5px;font-weight:700;padding:0 8px}
+.qnum{min-width:46px;height:30px;border-radius:999px;display:grid;place-items:center;background:color-mix(in srgb,var(--pc) 14%,var(--surface));color:var(--pc);font-size:13.5px;font-weight:800;padding:0 9px}
+.lv3 .qnum{background:color-mix(in srgb,var(--mood) 15%,var(--surface));color:var(--mood)}
+.lv4 .qnum{background:color-mix(in srgb,var(--coral) 15%,var(--surface));color:var(--coral)}
 details.qa.done .qnum{background:var(--ok);color:#fff}
-.qhint{font-size:13px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.qhint{font-size:13px;font-weight:600;color:var(--ink3);white-space:nowrap}
 details.qa[open] .qhint{visibility:hidden}
 details.qa[open] summary{border-bottom:1px solid var(--line)}
-.qbody{padding:14px 18px 14px 74px}
+.qbody{padding:16px 20px 16px 78px}
 .qbody p{margin:0 0 10px}
 .mastered{display:inline-flex;gap:8px;align-items:center;font:600 13.5px var(--sans);color:var(--ink2);cursor:pointer;margin-top:4px}
 .mastered input{accent-color:var(--ok);width:17px;height:17px}
 
-/* Pie */
-footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px solid var(--line);font-family:var(--sans);font-size:14px;color:var(--ink2)}
+/* Cuaderno */
+.field{display:block;margin:0 0 16px}
+.field span{display:block;font:600 14.5px var(--sans);margin-bottom:6px}
+.field input,.field textarea,.eval select,.eval textarea{width:100%;font:16px/1.5 var(--serif);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 13px;resize:vertical}
+.field input:focus,.field textarea:focus,.eval select:focus,.eval textarea:focus{outline:2px solid var(--pc);border-color:transparent}
+.eval{display:grid;gap:10px;margin:10px 0 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px}
+.evrow{display:grid;grid-template-columns:210px 96px 1fr;gap:10px;align-items:start}
+.evd{font:600 14.5px var(--sans);padding-top:10px}
+.eval select{font-family:var(--sans);padding:10px 8px}
+.evnote{font:500 16px var(--sans);margin:6px 0 0}
+.evnote strong{font-size:28px;color:var(--pc);margin:0 4px}
 
-/* ---------- Responsivo ---------- */
-@media (max-width:980px){
-  .hero-in{grid-template-columns:1fr;gap:32px}
+/* Pie y botones */
+footer.foot{max-width:1240px;margin:0 auto;padding:30px 28px 70px;border-top:1px solid var(--line);font:400 14px/1.6 var(--sans);color:var(--ink2)}
+.totop{position:fixed;right:20px;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+.menu-btn{display:none}
+
+@media (max-width:1020px){
+  .hero-in{grid-template-columns:1fr;gap:34px}
+  .board{grid-template-columns:1fr}
   .layout{grid-template-columns:1fr;gap:0}
-  aside.side{position:fixed;inset:0 auto 0 0;width:min(320px,86vw);max-height:none;height:100%;background:var(--paper);z-index:20;padding:calc(env(safe-area-inset-top,0px) + 20px) 18px 24px;transform:translateX(-102%);transition:transform .25s;border-right:1px solid var(--line)}
+  aside.side{position:fixed;inset:0 auto 0 0;width:min(330px,88vw);max-height:none;height:100%;background:var(--paper);z-index:40;padding:calc(env(safe-area-inset-top,0px) + 20px) 16px 24px;transform:translateX(-102%);transition:transform .25s;border-right:1px solid var(--line)}
   body.nav-open aside.side{transform:none}
-  .menu-btn{display:inline-flex;position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:30;font:700 15px var(--sans);background:var(--pine);color:#fff;border:0;border-radius:999px;padding:12px 18px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer}
-  .sessions{grid-template-columns:1fr}
+  .menu-btn{display:inline-flex;align-items:center;gap:8px;position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:45;font:700 15px var(--sans);background:var(--pine);color:#fff;border:0;border-radius:999px;padding:12px 18px;cursor:pointer}
 }
-@media (max-width:600px){
-  body{font-size:16px}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .hero{padding:44px 20px 110px}
+  .board,.cards,.layout{padding-left:16px;padding-right:16px}
+  .ses{grid-template-columns:1fr}
+  .opener{grid-template-columns:1fr;gap:6px;padding:22px}
   .qbody{padding:14px 16px}
   details.qa summary{grid-template-columns:auto 1fr}
   .qhint{display:none}
+  .evrow{grid-template-columns:1fr 96px}.evrow textarea{grid-column:1/-1}
 }
-
-/* ---------- Impresión / PDF ---------- */
 @media print{
-  @page{size:A4;margin:16mm 14mm}
-  body{background:#fff;font-size:11pt}
-  .hero{min-height:262mm;display:flex;align-items:center;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:40px 28px}
-  .sessions{display:none}
-  aside.side,.menu-btn,.qhint,.mastered{display:none!important}
-  .layout{display:block;padding:24px 0}
-  .part{break-before:page}
-  #kit{break-before:auto}
+  @page{size:A4;margin:15mm 13mm}
+  body{background:#fff;font-size:10.5pt}
+  .hero{min-height:268mm;display:flex;align-items:center;padding:40px 30px;break-after:page}
+  .hero-in{width:100%}
+  .board,.cards,aside.side,.menu-btn,.totop,.readbar,.qhint,.mastered,.marcador,.tools{display:none!important}
+  .layout{display:block;padding:0}
+  .part{break-before:page;margin:0}
   .prose{max-width:none}
-  .prose .table-wrap,.prose .diagram{width:100%!important}
-  .table-wrap,details.qa,blockquote.line,.diagram{break-inside:avoid}
-  th,.qnum,blockquote.line,.session .n,svg *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  a{text-decoration:none;color:inherit}
+  .prose .table-wrap,.prose .diagram,.prose [class^="g-"],.prose .eval{width:100%!important}
+  .table-wrap,details.qa,blockquote.line,.diagram,.card,.opener{break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ecg path{animation:none;stroke-dashoffset:0}
+  a{color:inherit;text-decoration:none}
+  .field input,.field textarea,.eval textarea{min-height:24mm}
 }
 </style>
 </head>
 <body>
+<div class="readbar" id="readbar"></div>
 <header class="hero">
-  <svg class="topo" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path d="M-20 520 C 180 470 320 520 470 440 S 760 300 900 330 S 1120 260 1240 200"/>
-    <path d="M-20 545 C 190 500 330 548 480 470 S 770 335 910 362 S 1130 296 1240 238"/>
-    <path d="M-20 570 C 200 530 340 576 490 500 S 780 370 920 394 S 1140 332 1240 276"/>
-    <path d="M-20 595 C 210 560 350 604 500 530 S 790 405 930 426 S 1150 368 1240 314"/>
-    <path d="M-20 495 C 170 440 310 492 460 410 S 750 265 890 298 S 1110 224 1240 162"/>
-    <path d="M-20 470 C 160 410 300 464 450 380 S 740 230 880 266 S 1100 188 1240 124"/>
-    <path d="M-20 445 C 150 380 290 436 440 350 S 730 195 870 234 S 1090 152 1240 86"/>
-    <path d="M700 250 C 760 205 840 200 880 236 S 860 300 800 296 S 690 290 700 250Z"/>
-    <path d="M725 252 C 770 222 830 220 858 244 S 842 284 800 282 S 718 276 725 252Z"/>
-    <path d="M760 254 C 785 238 818 238 832 250 S 822 270 800 268 S 755 266 760 254Z"/>
+  <svg class="topo" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M-20 560 C 180 510 320 560 470 480 S 760 340 900 370 S 1120 300 1240 240"/>
+    <path d="M-20 590 C 190 545 330 593 480 515 S 770 380 910 407 S 1130 341 1240 283"/>
+    <path d="M-20 620 C 200 580 340 626 490 550 S 780 420 920 444 S 1140 382 1240 326"/>
+    <path d="M-20 530 C 170 475 310 527 460 445 S 750 300 890 333 S 1110 259 1240 197"/>
+    <path d="M-20 500 C 160 440 300 494 450 410 S 740 260 880 296 S 1100 218 1240 154"/>
+    <path d="M-20 470 C 150 405 290 461 440 375 S 730 220 870 259 S 1090 177 1240 111"/>
+    <path d="M-20 440 C 140 370 280 428 430 340 S 720 180 860 222 S 1080 136 1240 68"/>
+    <path d="M690 270 C 750 222 840 216 884 254 S 864 322 800 318 S 680 312 690 270Z"/>
+    <path d="M718 272 C 765 240 832 238 862 263 S 846 305 800 303 S 711 297 718 272Z"/>
+    <path d="M756 275 C 783 258 820 258 836 271 S 826 292 800 290 S 751 288 756 275Z"/>
   </svg>
   <div class="hero-in">
     <div>
-      <p class="kicker">ABP de Medicina Interna, VIII semestre, Facultad de Medicina, Universidad de Antioquia</p>
+      <p class="kicker">ABP de Medicina Interna, Facultad de Medicina, Universidad de Antioquia</p>
       <h1>Doña Blanca Nury</h1>
-      <p class="lede">Kit completo para preparar, vivir y evaluar las dos sesiones del caso, alineado con la rúbrica de cinco dimensiones.</p>
-      <blockquote>«Doctora, yo vengo es porque ya no puedo ni subir la loma sin alcanzarme.»<cite>Consulta de primer nivel, comuna de ladera del noroccidente de Medellín</cite></blockquote>
+      <p class="lede">Tu guía personal para llegar preparado, participar con seguridad y destacar en las cinco dimensiones de la rúbrica.</p>
+      <blockquote>«Doctora, yo vengo es porque ya no puedo ni subir la loma sin alcanzarme.»<cite>Consulta de primer nivel, comuna de ladera de Medellín</cite></blockquote>
     </div>
-    <div class="monitor" aria-label="Signos vitales de la paciente">
-      <h2>Signos vitales al ingreso al consultorio</h2>
+    <div class="panel" aria-label="Signos vitales de la paciente">
+      <h2>Signos vitales al llegar al consultorio</h2>
       <div class="vitals">
-        <div class="vital"><div class="v">96<small>lpm</small></div><div class="l">Frecuencia cardíaca, arrítmica</div></div>
+        <div class="vital"><div class="v">96<small>lpm</small></div><div class="l">Frecuencia cardíaca, ruidos arrítmicos</div></div>
         <div class="vital"><div class="v">24<small>rpm</small></div><div class="l">Frecuencia respiratoria</div></div>
         <div class="vital"><div class="v">158/94</div><div class="l">Presión arterial, mmHg</div></div>
         <div class="vital warn"><div class="v">90<small>%</small></div><div class="l">SatO₂ al aire ambiente</div></div>
       </div>
-      <svg class="ecg" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 H40 L48 26 L54 10 L60 40 L66 4 L72 30 L78 26 H130 L138 26 L144 12 L150 38 L156 6 L162 30 L168 26 H200 L206 26 L212 14 L218 38 L224 4 L230 30 L236 26 H300 L308 26 L314 12 L320 40 L326 6 L332 30 L338 26 H400"/></svg>
-      <p class="note">62 años, IMC 21,8, tórax en tonel, temblor fino distal. «A veces pienso que sería mejor no despertar»</p>
+      <svg class="ecg" viewBox="0 0 400 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28 H40 L48 28 L54 12 L60 42 L66 5 L72 32 L78 28 H128 L136 28 L142 14 L148 40 L154 7 L160 32 L166 28 H196 L204 28 L210 16 L216 40 L222 5 L228 32 L234 28 H298 L306 28 L312 14 L318 42 L324 7 L330 32 L336 28 H400"/></svg>
+      <p class="note">62 años, tórax en tonel, temblor fino distal. «A veces pienso que sería mejor no despertar.»</p>
     </div>
   </div>
 </header>
-<div class="sessions">
-  <div class="session"><div class="n">1</div><div><b>Lunes 30 de noviembre, 9:00–12:30</b><span>Analizar el caso y pactar objetivos de aprendizaje</span></div></div>
-  <div class="session"><div class="n">2</div><div><b>Miércoles 2 de diciembre, 8:00–12:00</b><span>Presentar hallazgos, integrar resultados y construir el plan</span></div></div>
-</div>
+
+<section class="board" aria-label="Tu tablero">
+  <div class="box">
+    <h2>Tus sesiones</h2>
+    <p class="sub">Dos encuentros: el primero para analizar y pactar objetivos; el segundo para integrar y construir el plan.</p>
+    <div class="ses">
+      <div class="s"><div class="when">Lunes 30 de noviembre, 9:00–12:30</div><div class="what">Sesión 1: lectura del caso, hipótesis y objetivos</div><span class="left" data-count="2026-11-30T09:00:00">—</span></div>
+      <div class="s"><div class="when">Miércoles 2 de diciembre, 8:00–12:00</div><div class="what">Sesión 2: hallazgos, Documento 2, plan y evaluación</div><span class="left" data-count="2026-12-02T08:00:00">—</span></div>
+    </div>
+  </div>
+  <div class="box ringbox">
+    <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="Porcentaje de preparación"><circle class="bg" cx="60" cy="60" r="50"/><circle class="fg" id="ringfg" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16"/><text x="60" y="69" text-anchor="middle" id="ringpct">0%</text></svg>
+    <div class="ringinfo"><b>Tu preparación</b><br>Sube con cada pregunta que dominas, cada casilla que marcas y cada campo de tu cuaderno que llenas.</div>
+  </div>
+</section>
+<nav class="cards" aria-label="Partes de la guía">
+<a class="pcard pine" href="#kit"><span class="pnum">01</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M7 5H5v15h14V5h-2"/><path d="M8 11h8M8 15h5"/></svg><h3>Mi kit del caso</h3><p>Tu análisis, priorización, plan y estrategia de rúbrica</p><span class="pprog"><i data-pbar="kit"></i></span></a>
+<a class="pcard clay" href="#cuaderno"><span class="pnum">02</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><h3>Mi cuaderno de trabajo</h3><p>Escribe aquí: se guarda solo en este navegador</p><span class="pprog"><i data-pbar="cuaderno"></i></span></a>
+<a class="pcard coral" href="#participaciones"><span class="pnum">03</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg><h3>Participaciones para destacar</h3><p>Tipos de intervención, preguntas, perlas, productos y frases de rescate</p><span class="pprog"><i data-pbar="participaciones"></i></span></a>
+<a class="pcard oxy" href="#teoria"><span class="pnum">04</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><h3>Teoría ampliada</h3><p>Fisiopatología, farmacología, modelos y marcos</p><span class="pprog"><i data-pbar="teoria"></i></span></a>
+<a class="pcard mood" href="#guiones"><span class="pnum">05</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h5v5H7l-2 4z"/><path d="M14 7h5v5h-3l-2 4z"/></svg><h3>Guiones para la sesión</h3><p>Frases listas para cada paso y juego de roles</p><span class="pprog"><i data-pbar="guiones"></i></span></a>
+<a class="pcard ochre" href="#preguntas"><span class="pnum">06</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 16.5v.5"/></svg><h3>Practica: lo que te pueden preguntar</h3><p>54 preguntas en cuatro niveles, con respuesta modelo</p><span class="pprog"><i data-pbar="preguntas"></i></span></a>
+<a class="pcard slate" href="#fichas"><span class="pnum">07</span><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="11" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v9"/></svg><h3>Fichas de repaso rápido</h3><p>Escalas, valores, fórmulas, fármacos y glosario</p><span class="pprog"><i data-pbar="fichas"></i></span></a>
+</nav>
+
 <div class="layout">
   <aside class="side" id="side">
-    <div class="progress">
-      <p>Preguntas dominadas</p>
+    <div class="qprog">
+      <p>Preguntas de práctica dominadas</p>
       <strong id="pcount">0</strong> <span style="color:var(--ink2)">de 54</span>
       <div class="bar"><i id="pbar"></i></div>
       <div class="tools">
         <button type="button" id="openAll">Abrir respuestas</button>
         <button type="button" id="closeAll">Cerrarlas</button>
         <button type="button" id="printBtn">Guardar PDF</button>
-        <button type="button" id="themeBtn">Cambiar tema</button>
+        <button type="button" id="themeBtn">Tema claro u oscuro</button>
       </div>
     </div>
     <nav aria-label="Contenido">
-<div class="navpart pine"><a class="navhead" href="#kit">Kit del caso</a><ul><li><a href="#uso">Cómo usar este kit</a></li><li><a href="#mapa">Mapa del caso de un vistazo</a></li><li><a href="#agenda">Agenda y logística</a></li><li><a href="#caso">El caso en una página</a></li><li><a href="#problemas">Problemas, hipótesis y priorización</a></li><li><a href="#objetivos">Objetivos de aprendizaje para pactar</a></li><li><a href="#epoc">Repaso clínico: EPOC y poliglobulia</a></li><li><a href="#tab">Repaso clínico: trastorno bipolar y litio</a></li><li><a href="#comorbilidades">Repaso clínico: riesgo suicida, tabaco, tiroides y comorbilidades</a></li><li><a href="#determinantes">Determinantes sociales, género y ética</a></li><li><a href="#sesion2">Sesión 2: integrar la información nueva</a></li><li><a href="#rubrica">Cómo rendir en la rúbrica</a></li><li><a href="#fuentes">Fuentes</a></li></ul></div>
-<div class="navpart oxy"><a class="navhead" href="#teoria">Teoría ampliada</a><ul><li><a href="#t-abp">ABP y medicina basada en la evidencia</a></li><li><a href="#t-epoc">EPOC a fondo</a></li><li><a href="#t-tab">Trastorno bipolar a fondo</a></li><li><a href="#t-suicidio">Suicidio y tabaquismo</a></li><li><a href="#t-interna">Medicina interna integrada</a></li><li><a href="#t-sistema">Sistema de salud, determinantes, estigma y bioética</a></li></ul></div>
-<div class="navpart mood"><a class="navhead" href="#guiones">Guiones para la sesión</a><ul><li><a href="#g-s1">Guion de la sesión 1</a></li><li><a href="#g-s2">Guion de la sesión 2</a></li><li><a href="#g-clinicos">Guiones clínicos para juego de roles</a></li><li><a href="#g-evaluacion">Disenso, preguntas al tutor y evaluación</a></li></ul></div>
-<div class="navpart ochre"><a class="navhead" href="#preguntas">Banco de preguntas del tutor</a><ul><li><a href="#p-uso">Cómo usar el banco</a></li><li><a href="#p-n1">Nivel 1 · Conceptos básicos</a></li><li><a href="#p-n2">Nivel 2 · Aplicación al caso</a></li><li><a href="#p-n3">Nivel 3 · Integración biopsicosocial</a></li><li><a href="#p-n4">Nivel 4 · Pensamiento crítico, ética y sistema</a></li><li><a href="#p-trampa">Preguntas trampa</a></li></ul></div>
-<div class="navpart slate"><a class="navhead" href="#fichas">Fichas de repaso rápido</a><ul><li><a href="#f-escalas">Escalas del caso</a></li><li><a href="#f-valores">Valores y fórmulas</a></li><li><a href="#f-farmacos">Fármacos clave</a></li><li><a href="#f-glosario">Glosario para el paso 1</a></li></ul></div>
+<div class="navpart pine" data-part="kit"><a class="navhead" href="#kit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M7 5H5v15h14V5h-2"/><path d="M8 11h8M8 15h5"/></svg><span>Mi kit del caso</span><i class="mini"><b data-pbar="kit"></b></i></a><ul><li><a href="#uso">Cómo usar este kit</a></li><li><a href="#mapa">Mapa del caso de un vistazo</a></li><li><a href="#agenda">Agenda y logística</a></li><li><a href="#caso">El caso en una página</a></li><li><a href="#problemas">Problemas, hipótesis y priorización</a></li><li><a href="#objetivos">Objetivos de aprendizaje para pactar</a></li><li><a href="#epoc">Repaso clínico: EPOC y poliglobulia</a></li><li><a href="#tab">Repaso clínico: trastorno bipolar y litio</a></li><li><a href="#comorbilidades">Repaso clínico: riesgo suicida, tabaco, tiroides y comorbilidades</a></li><li><a href="#determinantes">Determinantes sociales, género y ética</a></li><li><a href="#sesion2">Sesión 2: integrar la información nueva</a></li><li><a href="#rubrica">Cómo rendir en la rúbrica</a></li><li><a href="#fuentes">Fuentes</a></li></ul></div>
+<div class="navpart clay" data-part="cuaderno"><a class="navhead" href="#cuaderno"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><span>Mi cuaderno de trabajo</span><i class="mini"><b data-pbar="cuaderno"></b></i></a><ul><li><a href="#c-rol">Mi rol y mis objetivos</a></li><li><a href="#c-preguntas">Mis preguntas problematizadoras</a></li><li><a href="#c-fuentes">Mis fuentes</a></li><li><a href="#c-exposicion">Mi exposición en la sesión 2</a></li><li><a href="#c-producto">Mi producto propio</a></li><li><a href="#c-notas">Mis notas de las sesiones</a></li><li><a href="#c-autoeval">Mi autoevaluación</a></li></ul></div>
+<div class="navpart coral" data-part="participaciones"><a class="navhead" href="#participaciones"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg><span>Participaciones para destacar</span><i class="mini"><b data-pbar="participaciones"></b></i></a><ul><li><a href="#a-como">Cómo participar para destacar</a></li><li><a href="#a-preguntas">Preguntas que puedes hacer al grupo</a></li><li><a href="#a-perlas">Perlas que demuestran preparación</a></li><li><a href="#a-productos">Productos propios que puedes llevar</a></li><li><a href="#a-rescate">Frases de rescate</a></li></ul></div>
+<div class="navpart oxy" data-part="teoria"><a class="navhead" href="#teoria"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><span>Teoría ampliada</span><i class="mini"><b data-pbar="teoria"></b></i></a><ul><li><a href="#t-abp">ABP y medicina basada en la evidencia</a></li><li><a href="#t-epoc">EPOC a fondo</a></li><li><a href="#t-tab">Trastorno bipolar a fondo</a></li><li><a href="#t-suicidio">Suicidio y tabaquismo</a></li><li><a href="#t-interna">Medicina interna integrada</a></li><li><a href="#t-sistema">Sistema de salud, determinantes, estigma y bioética</a></li></ul></div>
+<div class="navpart mood" data-part="guiones"><a class="navhead" href="#guiones"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h5v5H7l-2 4z"/><path d="M14 7h5v5h-3l-2 4z"/></svg><span>Guiones para la sesión</span><i class="mini"><b data-pbar="guiones"></b></i></a><ul><li><a href="#g-s1">Guion de la sesión 1</a></li><li><a href="#g-s2">Guion de la sesión 2</a></li><li><a href="#g-clinicos">Guiones clínicos para juego de roles</a></li><li><a href="#g-evaluacion">Disenso, preguntas al tutor y evaluación</a></li></ul></div>
+<div class="navpart ochre" data-part="preguntas"><a class="navhead" href="#preguntas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 16.5v.5"/></svg><span>Practica: lo que te pueden preguntar</span><i class="mini"><b data-pbar="preguntas"></b></i></a><ul><li><a href="#p-uso">Cómo usar el banco</a></li><li><a href="#p-n1">Nivel 1 · Conceptos básicos</a></li><li><a href="#p-n2">Nivel 2 · Aplicación al caso</a></li><li><a href="#p-n3">Nivel 3 · Integración biopsicosocial</a></li><li><a href="#p-n4">Nivel 4 · Pensamiento crítico, ética y sistema</a></li><li><a href="#p-trampa">Preguntas trampa</a></li></ul></div>
+<div class="navpart slate" data-part="fichas"><a class="navhead" href="#fichas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="11" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v9"/></svg><span>Fichas de repaso rápido</span><i class="mini"><b data-pbar="fichas"></b></i></a><ul><li><a href="#f-escalas">Escalas del caso</a></li><li><a href="#f-valores">Valores y fórmulas</a></li><li><a href="#f-farmacos">Fármacos clave</a></li><li><a href="#f-glosario">Glosario para el paso 1</a></li></ul></div>
     </nav>
   </aside>
   <main>
-<section class="part pine" id="kit"><header class="parthead"><h1>Kit del caso</h1><p>Análisis, priorización, plan y rúbrica</p></header><div class="prose"><h2 id="uso">Cómo usar este kit</h2>
-<p>Este kit tiene todo lo necesario para un ABP de nivel 4 en las cinco dimensiones: el análisis del caso, la teoría completa, guiones listos para decir en cada paso, un banco de preguntas del tutor de lo más simple a lo más complejo con respuestas modelo y fichas para memorizar escalas, valores y fármacos.</p>
+<section class="part pine" id="kit" data-part="kit"><header class="opener"><div class="opnum">01</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M7 5H5v15h14V5h-2"/><path d="M8 11h8M8 15h5"/></svg><h1>Mi kit del caso</h1><p>Tu análisis, priorización, plan y estrategia de rúbrica</p></div></header><div class="prose"><h2 id="uso">Cómo usar este kit</h2>
+<p>Este es tu kit personal para llegar preparado, participar con seguridad y salir con nivel 4 en las cinco dimensiones. Tienes tu análisis del caso, tu cuaderno de trabajo para escribir, la teoría completa, frases listas para decir en cada paso, preguntas para practicar de lo más simple a lo más complejo y fichas para memorizar.</p>
+<h3>Tu papel en este ABP</h3>
+<p>En el ABP tú construyes el conocimiento con tu grupo; el tutor facilita y observa. No se espera que llegues con el caso resuelto, sino que razones en voz alta, conectes ideas y aportes evidencia.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Lo que se espera de ti</th>
+<th>Lo que no se espera de ti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Llegar habiendo leído y con preguntas</td>
+<td>Saber ya el diagnóstico y el tratamiento definitivos</td>
+</tr>
+<tr>
+<td>Proponer hipótesis aunque no estés seguro</td>
+<td>Tener siempre la respuesta correcta</td>
+</tr>
+<tr>
+<td>Conectar lo que dicen tus compañeros</td>
+<td>Hablar más que los demás</td>
+</tr>
+<tr>
+<td>Traer fuentes de calidad y decir sus límites</td>
+<td>Leer diapositivas o copiar textos</td>
+</tr>
+<tr>
+<td>Reconocer lo que no sabes y convertirlo en objetivo</td>
+<td>Fingir que lo sabes todo</td>
+</tr>
+<tr>
+<td>Cuidar a la paciente como persona</td>
+<td>Juzgarla («es que no se cuida»)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tu meta personal: mostrarte preparado (D1), integrando (D2), construyendo con otros (D3), pensando críticamente (D4) y con mirada social y ética (D5).</p>
 <h3>Ruta de estudio</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -1316,7 +1449,331 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 </tr>
 </tbody>
 </table></div></div></section>
-<section class="part oxy" id="teoria"><header class="parthead"><h1>Teoría ampliada</h1><p>Fisiopatología, farmacología, modelos y marcos</p></header><div class="prose"><h2 id="t-abp">ABP y medicina basada en la evidencia</h2>
+<section class="part clay" id="cuaderno" data-part="cuaderno"><header class="opener"><div class="opnum">02</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><h1>Mi cuaderno de trabajo</h1><p>Escribe aquí: se guarda solo en este navegador</p></div></header><div class="prose"><h2 id="c-rol">Mi rol y mis objetivos</h2>
+<p>Este es tu espacio: lo que escribas se guarda automáticamente en este navegador. Todos los campos vienen llenos con una propuesta completa, construida sobre el objetivo más probable y de mayor peso del caso (tratamiento de la depresión bipolar con ERC, EPOC y riesgo suicida). Léela, hazla tuya y ajústala después de cada sesión: lo anticipado está marcado como tal para que lo corrijas con lo que realmente ocurra.</p>
+<label class="field"><span>Mi rol en la sesión 1 y cómo lo voy a ejercer</span><textarea rows="3" data-store="c-rol1" placeholder="">Propuesta: ofrecerme como secretario/a en la sesión 1. Es el rol que más luce en D3 porque obliga a organizar y sintetizar lo que dice el grupo.
+
+Si soy secretario/a: escribo en el tablero en seis bloques (respiratorio, salud mental, tabaco, comorbilidades, determinantes, sistema de salud) con la paciente al centro; uso flechas para las conexiones; cada 20–30 minutos leo un resumen en voz alta («Hasta ahora tenemos…»); al final dejo la lista de objetivos con responsable y fuente.
+
+Si soy moderador/a: presento los siete pasos y los tiempos; doy la palabra en orden e invito a quien no ha hablado («Laura, ¿qué opinas?»); corto con amabilidad las discusiones largas («Lo dejamos como objetivo»); hago el resumen de cierre.
+
+Si soy participante: cumplo mi marcador de participación (dato con fuente, dos conexiones, una pregunta problematizadora, una mirada social o ética, retomar a un compañero, invitar a alguien, proponer una síntesis).</textarea></label>
+<label class="field"><span>Mi rol en la sesión 2 y cómo lo voy a ejercer</span><textarea rows="3" data-store="c-rol2" placeholder="">Probablemente participante y expositor/a de mi objetivo.
+
+Antes de exponer: escucho a mis compañeros y anoto dos ideas para conectar con mi tema.
+Al exponer: sigo mi guion de 5–7 minutos y comparto la matriz.
+Al recibir el Documento 2: propongo revisarlo en tres bloques (respiratorio, salud mental, metabólico-renal) y digo qué confirma, qué descarta y qué cambia.
+En el plan: propongo organizarlo por horizontes (hoy, una semana, un mes, tres meses) y defiendo que incluya relevo para la madre, reafiliación y reconexión con el grupo de oración.
+En el cierre: autoevaluación con ejemplos concretos y coevaluación respetuosa.</textarea></label>
+<label class="field"><span>El objetivo de aprendizaje que me asignaron</span><textarea rows="3" data-store="c-obj1" placeholder="">Objetivo sugerido (cámbialo si te asignan otro): proponer, con base en la evidencia, el tratamiento del episodio depresivo bipolar de Doña Blanca considerando su enfermedad renal crónica probable (TFG 52), su EPOC, su hipotiroidismo subclínico y su riesgo suicida, comparando el litio con sus alternativas.
+
+Preguntas que debo poder responder:
+1. ¿Por qué es depresión bipolar y no unipolar, y por qué un antidepresivo solo está contraindicado?
+2. ¿Cuáles son las opciones de primera línea y qué evidencia tienen?
+3. ¿Qué beneficio único ofrece el litio y qué riesgos tiene en ella (riñón, tiroides, paratiroides, interacciones con losartán)?
+4. ¿Qué alternativa es más segura si no se pueden hacer litemias a tiempo?
+5. ¿Cómo se integra el tratamiento con el plan de seguridad y el sistema de salud?</textarea></label>
+<label class="field"><span>Mi plan B si me asignan otro objetivo</span><textarea rows="3" data-store="c-obj2" placeholder="">Si me asignan otro objetivo, ya tengo base en el kit:
+• Riesgo suicida → «Riesgo suicida» del kit, teoría de Joiner y Klonsky, plan de Stanley-Brown (fuente 7), mhGAP (fuente 5).
+• EPOC → repaso clínico, teoría ampliada, GOLD 2027 (fuente 6), cálculo del gradiente A–a a la altitud de Medellín.
+• Tabaquismo → teoría ampliada, EAGLES (fuente 4), entrevista motivacional, CYP1A2.
+• Determinantes y ética → marcos de Solar e Irwin (fuente 8), Breilh, interseccionalidad, Ley 1751 y Ley 1616, afiliación de oficio.
+• Litio y comorbilidades → ficha del litio, McKnight (fuente 3), tabla de órganos blanco.
+En todos los casos: dos fuentes de calidad con su limitación, un producto de una página y una conexión con otro tema.</textarea></label>
+<label class="field"><span>Compañeros con quienes se cruza mi tema y cómo lo voy a conectar</span><textarea rows="3" data-store="c-cruces" placeholder="">• Quien estudie el sistema de salud: sin litemias en menos de una semana y sin entrega de medicamentos, la opción del litio no es segura. Frase: «Lo que presentó [nombre] sobre las barreras de la EPS define cuál de mis dos opciones es viable».
+• Quien estudie EPOC: la prednisolona de las exacerbaciones puede precipitar manía y los ICS empeoran la osteoporosis que ya limita mis opciones. Frase: «Eso conecta con mi tema porque…».
+• Quien estudie riesgo suicida: el litio es parte del plan antisuicida, pero también un medio letal en casa; la entrega fraccionada une ambos temas.
+• Quien estudie tabaquismo: el litio no cambia al dejar de fumar, pero olanzapina, clozapina y cafeína sí (CYP1A2).
+• Quien estudie determinantes: la adherencia al litio depende del cuidado que ella hace de noche, de su escolaridad y del estigma.</textarea></label>
+<h2 id="c-preguntas">Mis preguntas problematizadoras</h2>
+<p>Cinco preguntas: tres principales y dos de reserva. Cada una trae por qué hacerla, en qué momento y qué respuestas puedes esperar, para que sigas la discusión con argumentos.</p>
+<label class="field"><span>Pregunta 1 (D4, D5)</span><textarea rows="3" data-store="c-pq1" placeholder="">¿Estamos ante un abandono terapéutico o ante barreras de acceso? Si la EPS no entrega el litio y la litemia tarda 2–4 meses, ¿cómo cambia eso nuestro plan?
+
+Por qué hacerla: cuestiona un supuesto del grupo y del sistema (D4) y trae los determinantes sociales al centro (D5). Evita el error de nivel 1 de culpar a la paciente.
+Cuándo: en la lluvia de ideas o al sistematizar, cuando alguien diga «abandonó el tratamiento» o «no se cuida».
+Respuestas que puedes esperar: «Es ambas cosas: hubo efectos adversos y también barreras». Tu réplica: «Entonces el plan debe atacar ambas: manejar el temblor y el embotamiento, y gestionar entrega, litemias y reafiliación».</textarea></label>
+<label class="field"><span>Pregunta 2 (D2)</span><textarea rows="3" data-store="c-pq2" placeholder="">¿Cómo se influyen la EPOC y el episodio depresivo bipolar, y qué papel tiene el cigarrillo como conducta, como causa de la EPOC y como modificador de fármacos?
+
+Por qué hacerla: obliga a integrar dimensiones en vez de tratar enfermedades por separado (D2 nivel 4).
+Cuándo: al sistematizar las hipótesis, cuando el grupo tenga ya los bloques respiratorio y mental en el tablero.
+Respuestas que puedes esperar: «La disnea la aísla y la deprime; la depresión reduce la adherencia y aumenta el tabaco». Tu aporte: «Además, el humo induce CYP1A2; al dejar de fumar suben olanzapina, clozapina y cafeína, así que la cesación debe coordinarse con el tratamiento psiquiátrico».</textarea></label>
+<label class="field"><span>Pregunta 3 (D4, D5)</span><textarea rows="3" data-store="c-pq3" placeholder="">Si reiniciamos el litio, el único fármaco con efecto antisuicida probado, sin poder monitorear litemias ni función renal a tiempo, ¿es una decisión segura y ética? ¿Qué alternativa tendríamos?
+
+Por qué hacerla: plantea un dilema real entre beneficencia y no maleficencia, sin respuesta única (D4 y D5 nivel 4).
+Cuándo: en la sesión 2, después de ver la TFG de 52 y la litemia de 0,4, al discutir el estabilizador.
+Respuestas que puedes esperar: «Sí, porque el riesgo suicida es alto» o «No, porque la toxicidad puede matarla». Tu síntesis: «Ambas posturas tienen razón; la salida es condicionar el litio a litemias prioritarias o elegir quetiapina mientras tanto, y decidirlo con ella y con psiquiatría».</textarea></label>
+<label class="field"><span>Pregunta de reserva 4 (D4)</span><textarea rows="3" data-store="c-pq4" placeholder="">¿Los criterios de oxígeno domiciliario, definidos a nivel del mar, se pueden aplicar igual a una paciente que vive en una ladera de Medellín, a más de 1.500 m?
+
+Por qué hacerla: muestra pensamiento crítico sobre la aplicabilidad de la evidencia (D4) y que hiciste el cálculo del gradiente A–a.
+Cuándo: al interpretar los gases arteriales en la sesión 2.
+Tu dato de respaldo: con presión barométrica de unos 640 mmHg, su P_AO₂ estimada es ~69,5 mmHg y su gradiente A–a ~7,5 mmHg, casi normal: parte de su hipoxemia la explica la altura.</textarea></label>
+<label class="field"><span>Pregunta de reserva 5 (D5)</span><textarea rows="3" data-store="c-pq5" placeholder="">¿Quién cuida a la cuidadora? Si Doña Blanca se hospitaliza o recae, ¿quién atiende a su madre de 84 años y a su nieto de 6?
+
+Por qué hacerla: hace visible el trabajo de cuidado no remunerado con sesgo de género y muestra que el plan no funciona sin relevo (D5).
+Cuándo: al construir el plan, si el grupo se concentra solo en los fármacos.
+Tu propuesta: trabajo social, programas de cuidado del adulto mayor, apoyo a la hija como cuidadora (preguntarle cómo está) y escala de Zarit para medir la sobrecarga.</textarea></label>
+<h2 id="c-fuentes">Mis fuentes</h2>
+<p>Ocho fuentes que cubren las cinco dimensiones: tratamiento, evidencia de efecto antisuicida y toxicidad, cesación tabáquica, primer nivel, EPOC, plan de seguridad y determinantes. Para cada una: referencia, tipo, hallazgo clave, limitación para Doña Blanca y cómo citarla en voz alta.</p>
+<label class="field"><span>Fuente 1 · Tratamiento del TAB</span><textarea rows="3" data-store="c-f1" placeholder="">Yatham LN, Kennedy SH, Parikh SV, Schaffer A, Bond DJ, Frey BN, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord. 2018;20(2):97–170.
+Tipo: guía de práctica clínica internacional, basada en revisión de la evidencia y consenso de expertos.
+Hallazgo clave: en la depresión bipolar I, la primera línea es quetiapina, litio, lamotrigina o lurasidona (sola o con litio o valproato); los antidepresivos en monoterapia no se recomiendan; el litio es el estándar de mantenimiento.
+Limitación para Doña Blanca: pocos datos en enfermedad renal crónica, multimorbilidad y población latinoamericana; supone acceso oportuno a litemias y especialistas.
+Cómo citarla: «Según las guías CANMAT/ISBD de 2018, la primera línea en depresión bipolar es…».</textarea></label>
+<label class="field"><span>Fuente 2 · Litio y suicidio</span><textarea rows="3" data-store="c-f2" placeholder="">Cipriani A, Hawton K, Stockton S, Geddes JR. Lithium in the prevention of suicide in mood disorders: updated systematic review and meta-analysis. BMJ. 2013;346:f3646.
+Tipo: revisión sistemática y metaanálisis de ensayos clínicos aleatorizados.
+Hallazgo clave: el litio redujo el suicidio y la mortalidad por cualquier causa frente a placebo en personas con trastornos del ánimo.
+Limitación para Doña Blanca: ensayos pequeños con pocos eventos, en condiciones de adherencia y monitoreo que no existen en su contexto; no incluye pacientes con ERC.
+Cómo citarla: «Un metaanálisis publicado en el BMJ en 2013 mostró que el litio reduce el suicidio en trastornos del ánimo; en ella, con un hermano fallecido por suicidio, ese beneficio pesa mucho».</textarea></label>
+<label class="field"><span>Fuente 3 · Toxicidad del litio</span><textarea rows="3" data-store="c-f3" placeholder="">McKnight RF, Adida M, Budge K, Stockton S, Goodwin GM, Geddes JR. Lithium toxicity profile: a systematic review and meta-analysis. Lancet. 2012;379(9817):721–728.
+Tipo: revisión sistemática y metaanálisis.
+Hallazgo clave: el litio se asocia con menor capacidad de concentración urinaria, hipotiroidismo e hiperparatiroidismo, y con una reducción pequeña de la TFG con bajo riesgo absoluto de falla renal terminal.
+Limitación para Doña Blanca: estudios heterogéneos, en su mayoría observacionales; no responde cómo dosificar con TFG 52 y losartán.
+Cómo citarla: «Según el metaanálisis del Lancet de 2012, el litio afecta tiroides, riñón y paratiroides; justo lo que vemos en ella con TSH 8,9 y TFG 52».</textarea></label>
+<label class="field"><span>Fuente 4 · Cesación tabáquica en trastorno mental</span><textarea rows="3" data-store="c-f4" placeholder="">Anthenelli RM, Benowitz NL, West R, St Aubin L, McRae T, Lawrence D, et al. Neuropsychiatric safety and efficacy of varenicline, bupropion, and nicotine patch in smokers with and without psychiatric disorders (EAGLES): a double-blind, randomised, placebo-controlled clinical trial. Lancet. 2016;387(10037):2507–2520.
+Tipo: ensayo clínico aleatorizado, doble ciego, multicéntrico.
+Hallazgo clave: en fumadores con trastorno psiquiátrico, vareniclina y bupropión no aumentaron de forma significativa los eventos neuropsiquiátricos frente a placebo o parche de nicotina, y la vareniclina fue la más eficaz para lograr abstinencia.
+Limitación para Doña Blanca: pacientes estables y seleccionados, no en episodio agudo; disponibilidad de vareniclina en el plan de beneficios por verificar.
+Cómo citarla: «El ensayo EAGLES, publicado en el Lancet en 2016, respalda que la cesación farmacológica es segura en personas con trastorno mental, con vigilancia del ánimo».</textarea></label>
+<label class="field"><span>Fuente 5 · Salud mental en el primer nivel en Colombia</span><textarea rows="3" data-store="c-f5" placeholder="">Ministerio de Salud y Protección Social de Colombia. Adaptación para Colombia de las guías de atención del Programa de acción para superar las brechas en salud mental (mhGAP) de la OMS. Disponible en: minsalud.gov.co (documento «adaptacion-colombia-guias-atencion-mhgap.pdf»).
+Tipo: guía de atención para el primer nivel, adaptada al contexto colombiano.
+Hallazgo clave: el médico general puede evaluar y manejar la depresión, el trastorno bipolar y el riesgo de autolesión o suicidio, con criterios claros de remisión.
+Limitación para Doña Blanca: guía general, no aborda la multimorbilidad (EPOC + ERC) ni las barreras de la EPS.
+Cómo citarla: «La adaptación colombiana de mhGAP nos respalda para no esperar tres meses a psiquiatría: desde el primer nivel podemos hacer el plan de seguridad e iniciar el manejo».</textarea></label>
+<label class="field"><span>Fuente 6 · EPOC</span><textarea rows="3" data-store="c-f6" placeholder="">Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report. goldcopd.org; noviembre de 2026. Complementar con el resumen de cambios de GOLD 2026.
+Tipo: estrategia internacional basada en evidencia, actualizada cada año.
+Hallazgo clave: desde GOLD 2026 basta una exacerbación moderada para el grupo E (tratamiento con LABA + LAMA); GOLD 2027 añade una sección sobre retos globales (falta de espirometría, inhaladores inaccesibles) y una «nueva narrativa» que reconoce causas distintas al tabaco.
+Limitación para Doña Blanca: criterios de oxígeno definidos a nivel del mar; menos evidencia en EPOC por biomasa y en mujeres.
+Cómo citarla: «El informe GOLD 2027 reconoce que muchas personas en países como Colombia no tienen espirometría ni inhaladores, justo como Doña Blanca».</textarea></label>
+<label class="field"><span>Fuente 7 · Plan de seguridad en riesgo suicida</span><textarea rows="3" data-store="c-f7" placeholder="">Stanley B, Brown GK. Safety Planning Intervention: a brief intervention to mitigate suicide risk. Cogn Behav Pract. 2012;19(2):256–264.
+Tipo: artículo de descripción de la intervención (con base en evidencia posterior de efectividad).
+Hallazgo clave: el plan de seguridad incluye seis pasos: señales de alerta, estrategias propias, personas y lugares que distraen, personas a quienes pedir ayuda, profesionales y líneas, y restricción de medios.
+Limitación para Doña Blanca: diseñado en contextos de altos ingresos; hay que adaptarlo a su escolaridad (lenguaje simple, escrito con ella) y a las líneas locales (192 opción 4, Línea Amiga 106).
+Cómo citarla: «Propongo construir con ella el plan de seguridad de Stanley y Brown, adaptado a su lenguaje, con su hija guardando los medicamentos».</textarea></label>
+<label class="field"><span>Fuente 8 · Determinantes sociales</span><textarea rows="3" data-store="c-f8" placeholder="">Solar O, Irwin A. A conceptual framework for action on the social determinants of health. Social Determinants of Health Discussion Paper 2 (Policy and Practice). Ginebra: Organización Mundial de la Salud; 2010.
+Tipo: marco conceptual de la Comisión de Determinantes Sociales de la OMS.
+Hallazgo clave: distingue determinantes estructurales (posición socioeconómica, género, políticas) que actúan a través de determinantes intermedios (vivienda, trabajo, servicios de salud) para producir inequidades.
+Limitación para Doña Blanca: marco general; conviene complementarlo con la mirada latinoamericana de la determinación social (Breilh) y con la interseccionalidad.
+Cómo citarla: «Con el marco de la OMS, la pobreza, el género y la ruralidad son determinantes estructurales que llegan a ella a través del inquilinato húmedo, la carga de cuidado y las barreras de la EPS».</textarea></label>
+<h2 id="c-exposicion">Mi exposición en la sesión 2</h2>
+<p>Guion palabra por palabra para 5–7 minutos. Ensáyalo en voz alta con cronómetro y quédate con las palabras clave el día de la sesión.</p>
+<label class="field"><span>Mi objetivo (20 s)</span><textarea rows="3" data-store="c-e1" placeholder="">«Mi objetivo era proponer, con base en la evidencia, el tratamiento del episodio depresivo bipolar de Doña Blanca, teniendo en cuenta su enfermedad renal crónica probable, su EPOC, su hipotiroidismo subclínico y su riesgo suicida.»</textarea></label>
+<label class="field"><span>Mis fuentes y su calidad (40 s)</span><textarea rows="3" data-store="c-e2" placeholder="">«Usé tres fuentes principales. Primero, la guía CANMAT/ISBD de 2018, que es la referencia internacional para el trastorno bipolar. Segundo, un metaanálisis de ensayos clínicos publicado en el BMJ en 2013 sobre litio y suicidio. Tercero, un metaanálisis del Lancet de 2012 sobre la toxicidad del litio. Lo contrasté con la adaptación colombiana de mhGAP de Minsalud.
+Su limitación común es que casi no incluyen pacientes con enfermedad renal, multimorbilidad ni población latinoamericana, y suponen que el monitoreo es oportuno, algo que en su EPS no ocurre.»</textarea></label>
+<label class="field"><span>Mis tres hallazgos clave (3 min)</span><textarea rows="3" data-store="c-e3" placeholder="">«Primer hallazgo: en la depresión bipolar tipo I, la primera línea es quetiapina, litio, lamotrigina o lurasidona. Un antidepresivo solo está contraindicado porque puede inducir manía o ciclación rápida. Esto descarta, por ejemplo, darle solo fluoxetina.
+
+Segundo hallazgo: el litio es el único fármaco con efecto antisuicida consistente en metaanálisis. En Doña Blanca, que tiene ideación activa según la escala de Columbia, un hermano fallecido por suicidio y depresión sin tratamiento, ese beneficio pesa muchísimo.
+
+Tercer hallazgo: el litio afecta la tiroides, el riñón y la paratiroides. En ella ya vemos una TSH de 8,9 y una TFG de 52. Además, el losartán sube la litemia. Por eso, si se usa, debe ser a dosis baja, con meta de 0,6 a 0,8 mEq/L y monitoreo más frecuente, y conviene pedir calcio y PTH.»</textarea></label>
+<label class="field"><span>Aplicación a Doña Blanca (1–2 min)</span><textarea rows="3" data-store="c-e4" placeholder="">«Con todo esto, propongo una decisión compartida con ella, su hija y psiquiatría, con dos opciones.
+
+Opción A, si logramos litemias en menos de una semana: litio a dosis baja, litemia a los 5–7 días, cambiar losartán por amlodipino, evitar AINE, entrega fraccionada con la hija guardando el frasco, y control de TSH, creatinina y calcio.
+
+Opción B, si no hay monitoreo oportuno: quetiapina, con control de peso, glucemia y lípidos por su síndrome metabólico, y prevención de caídas por la osteoporosis.
+
+En ambas: plan de seguridad hoy, considerar levotiroxina por el hipotiroidismo, psiquiatría prioritaria y reafiliación desde el primer día. Y psicoeducación con la familia, porque parte del abandono fue por efectos adversos que nadie le manejó.»</textarea></label>
+<label class="field"><span>Conexión con el tema de un compañero (30 s)</span><textarea rows="3" data-store="c-e5" placeholder="">«Mi tema se cruza con lo que presentó [nombre] sobre el sistema de salud: sin litemias oportunas, la opción del litio no es segura, así que las barreras de la EPS deciden el tratamiento. Y con lo que dijo [nombre] sobre EPOC: la prednisolona de las exacerbaciones puede precipitar manía, así que hay que avisarle a la familia qué vigilar.»</textarea></label>
+<label class="field"><span>Mi pregunta abierta (20 s)</span><textarea rows="3" data-store="c-e6" placeholder="">«Me queda una pregunta para el grupo: ¿es ético iniciar litio si el sistema no garantiza monitorearlo, o es peor privarla del único fármaco con efecto antisuicida? ¿Qué priorizarían ustedes?»</textarea></label>
+<label class="field"><span>Respuestas preparadas si el tutor me pregunta</span><textarea rows="3" data-store="c-e7" placeholder="">Si me preguntan por qué no lamotrigina: «Es buena para prevenir depresión, pero su titulación lenta (unas seis semanas) la hace poco útil en un episodio agudo con ideación».
+Si me preguntan por la lurasidona: «Tiene mejor perfil metabólico, pero su disponibilidad y costo en el plan de beneficios están por verificar».
+Si me preguntan si dejar de fumar cambia la litemia: «No, porque el litio se elimina por el riñón; lo que cambia es lo que se metaboliza por CYP1A2, como olanzapina, clozapina y cafeína».
+Si me preguntan cuándo remitir a urgencias: «Si aparece intención o plan suicida, signos de toxicidad por litio o una exacerbación con SatO₂ menor de 88 %».
+Si me preguntan algo que no sé: «No lo tengo claro y prefiero no inventarlo; lo reviso en la guía y lo traigo».</textarea></label>
+<ul>
+<li class="task"><label><input type="checkbox" data-store="cuaderno-task-1"><span>Ensayé la exposición en voz alta con cronómetro</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="cuaderno-task-2"><span>Tengo impresa o en pantalla mi matriz de una página</span></label></li>
+</ul>
+<h2 id="c-producto">Mi producto propio</h2>
+<p>La matriz de decisión del estabilizador, lista para compartir con el grupo (D1 nivel 4).</p>
+<label class="field"><span>Matriz de decisión: estabilizador para Doña Blanca</span><textarea rows="3" data-store="c-prod" placeholder="">MATRIZ DE DECISIÓN: ESTABILIZADOR PARA DOÑA BLANCA
+(verde = favorable · amarillo = precaución · rojo = desfavorable)
+
+LITIO
+• Efecto antisuicida: VERDE (único con evidencia consistente)
+• Riñón (TFG 52, losartán): ROJO (riesgo de acumulación y toxicidad)
+• Metabolismo (síndrome metabólico): AMARILLO (aumento de peso)
+• Hueso y caídas (osteoporosis): AMARILLO (hiperparatiroidismo)
+• Tiroides (TSH 8,9): ROJO (empeora el hipotiroidismo)
+• Monitoreo necesario: ROJO (litemias 2–4 meses de espera)
+• Seguridad en sobredosis: ROJO (muy tóxico)
+• Disponibilidad y costo: VERDE (barato, en el plan de beneficios)
+
+QUETIAPINA
+• Efecto antisuicida: AMARILLO (sin efecto específico demostrado)
+• Riñón: VERDE
+• Metabolismo: ROJO (empeora glucosa y lípidos)
+• Hueso y caídas: AMARILLO (sedación, ortostatismo)
+• Tiroides: VERDE
+• Monitoreo: AMARILLO (control metabólico)
+• Sobredosis: AMARILLO
+• Disponibilidad: VERDE
+
+LAMOTRIGINA
+• Efecto antisuicida: AMARILLO
+• Riñón: VERDE
+• Metabolismo: VERDE (neutra en peso)
+• Hueso y caídas: VERDE
+• Tiroides: VERDE
+• Monitoreo: VERDE (sin niveles), pero titulación lenta de unas 6 semanas
+• Sobredosis: AMARILLO
+• Riesgo propio: exantema grave (Stevens-Johnson)
+
+LURASIDONA
+• Metabolismo: VERDE (mejor perfil)
+• Riñón: AMARILLO (ajustar dosis)
+• Disponibilidad y costo: ROJO (por verificar)
+
+CONCLUSIÓN PARA DISCUTIR: ninguna opción es perfecta. Litio si se garantizan litemias prioritarias y entrega fraccionada; quetiapina con control metabólico si no. La decisión se comparte con ella, su hija y psiquiatría.</textarea></label>
+<h2 id="c-notas">Mis notas de las sesiones</h2>
+<p>Notas anticipadas: lo que probablemente ocurrirá y lo que debes capturar. Reemplaza o completa con lo que realmente pase.</p>
+<label class="field"><span>Sesión 1 · lunes 30 de noviembre</span><textarea rows="3" data-store="c-n1" placeholder="">NOTAS ANTICIPADAS (reemplaza con lo que realmente ocurra)
+
+Términos que probablemente se aclaren: tórax en tonel, labios fruncidos, litemia, TAB tipo I, régimen subsidiado, espirometría posbroncodilatador.
+
+Definición del problema que propondré: «Mujer de 62 años con EPOC sin estadificar, TAB I en episodio depresivo con ideación de muerte y tabaquismo pesado, cuyo tratamiento se ha interrumpido por efectos adversos, estigma y barreras del sistema, en un contexto de pobreza y carga de cuidado».
+
+Hipótesis por bloque que deberían salir:
+• Respiratorio: EPOC grave por tabaco y biomasa; posible exacerbación no resuelta; poliglobulia secundaria.
+• Salud mental: episodio depresivo bipolar por abandono del litio; riesgo suicida; posible hipotiroidismo por litio.
+• Tabaco: regulador emocional, causa de EPOC, interacción farmacológica, humo para el nieto.
+• Comorbilidades: HTA no controlada, posible ERC por litio, osteoporosis, síndrome metabólico, arritmia por precisar.
+• Determinantes: cuidado de dos personas, informalidad, inseguridad alimentaria, estigma, violencia previa.
+• Sistema: esperas de 2–4 meses, falta de entrega, programas que no asiste.
+
+Paraclínicos que propondré: espirometría, gases, Rx, hemograma con eosinófilos, litemia, TSH, creatinina, calcio, glucemia, HbA1c, lípidos, EKG, DEXA.
+
+Para capturar en vivo: qué compañero aportó algo que quiero retomar el miércoles; qué objetivo me asignaron; dudas que surgieron; qué dijo el tutor sobre la dinámica.</textarea></label>
+<label class="field"><span>Sesión 2 · miércoles 2 de diciembre</span><textarea rows="3" data-store="c-n2" placeholder="">NOTAS ANTICIPADAS (reemplaza con lo que realmente ocurra)
+
+Lo que probablemente confirme el Documento 2:
+• EPOC GOLD 3, grupo E (VEF₁/CVF 0,58; VEF₁ 46 %; mMRC 3; CAT 24).
+• Hipoxemia leve sin hipercapnia (PaO₂ 62, PaCO₂ 44): no cumple criterios de oxígeno hoy.
+• Poliglobulia secundaria (Hb 16,8; Hto 51 %).
+• Litemia subterapéutica (0,4): toma intermitente.
+• Hipotiroidismo subclínico (TSH 8,9) y ERC probable G3a (TFG 52).
+• Síndrome metabólico y osteoporosis (T −2,6).
+• Depresión moderadamente grave (PHQ-9 16), ansiedad moderada (GAD-7 12), C-SSRS ítem 2.
+• Giros sociales: afiliación vencida, fuma dentro de la casa, nieto con tos, gas sin ventilación.
+
+Decisiones que deberían tomarse en el plan: estabilizador (litio frente a quetiapina), LABA + LAMA, cesación con apoyo farmacológico, cambio de losartán si hay litio, estatina, bisfosfonato, plan de seguridad, reafiliación, relevo para la madre.
+
+Para capturar en vivo: qué decidió el grupo y por qué; qué me corrigió el tutor; qué preguntas quedaron abiertas; la realimentación que recibí en la coevaluación.</textarea></label>
+<h2 id="c-autoeval">Mi autoevaluación</h2>
+<p>Cada dimensión trae la meta de nivel 4 y la evidencia concreta que debes mostrar. Al terminar cada sesión, elige tu nivel con honestidad y ajusta el texto con lo que realmente hiciste; la nota se calcula sola.</p>
+<div class="eval"><div class="evrow"><span class="evd">D1 Preparación y fuentes</span><select data-store="ev-0" aria-label="Nivel D1 Preparación y fuentes"><option value="">Nivel</option><option>1</option><option>2</option><option>3</option><option>4</option></select><textarea data-store="evt-0" rows="3" placeholder="Evidencia concreta y qué mejorar">Meta nivel 4: traer fuentes diversas de alta calidad (CANMAT 2018, metaanálisis BMJ 2013 y Lancet 2012, EAGLES, GOLD 2027, mhGAP Colombia), valorar sus limitaciones para una mujer latinoamericana con multimorbilidad en altitud, señalar vacíos de evidencia y compartir mi matriz de decisión.
+Evidencia que mostraré: citar cada fuente con año y su limitación en voz alta.</textarea></div><div class="evrow"><span class="evd">D2 Pensamiento integrador</span><select data-store="ev-1" aria-label="Nivel D2 Pensamiento integrador"><option value="">Nivel</option><option>1</option><option>2</option><option>3</option><option>4</option></select><textarea data-store="evt-1" rows="3" placeholder="Evidencia concreta y qué mejorar">Meta nivel 4: mostrar cómo cada dimensión modifica a las otras (el tabaco como conducta, causa y modificador de fármacos; la ERC que limita el litio; la osteoporosis que limita ICS y sedantes) y proponer un plan por horizontes con metas medibles.
+Evidencia que mostraré: mis preguntas 2 y 3 y el plan de hoy, una semana, un mes y tres meses.</textarea></div><div class="evrow"><span class="evd">D3 Participación</span><select data-store="ev-2" aria-label="Nivel D3 Participación"><option value="">Nivel</option><option>1</option><option>2</option><option>3</option><option>4</option></select><textarea data-store="evt-2" rows="3" placeholder="Evidencia concreta y qué mejorar">Meta nivel 4: liderar sin desplazar, nombrar los aportes de otros, sintetizar en un esquema y convertir el desacuerdo sobre el litio en una pregunta productiva.
+Evidencia que mostraré: marcador de participación con los seis tipos, al menos dos «retomando a…» y una invitación a quien no habló.</textarea></div><div class="evrow"><span class="evd">D4 Pensamiento crítico</span><select data-store="ev-3" aria-label="Nivel D4 Pensamiento crítico"><option value="">Nivel</option><option>1</option><option>2</option><option>3</option><option>4</option></select><textarea data-store="evt-3" rows="3" placeholder="Evidencia concreta y qué mejorar">Meta nivel 4: identificar supuestos no explícitos (abandono frente a barreras, criterios de oxígeno a nivel del mar) y llegar a conclusiones matizadas y abiertas.
+Evidencia que mostraré: preguntas 1 y 4, y reconocer en voz alta lo que no sabemos.</textarea></div><div class="evrow"><span class="evd">D5 Determinantes y ética</span><select data-store="ev-4" aria-label="Nivel D5 Determinantes y ética"><option value="">Nivel</option><option>1</option><option>2</option><option>3</option><option>4</option></select><textarea data-store="evt-4" rows="3" placeholder="Evidencia concreta y qué mejorar">Meta nivel 4: análisis interseccional (género, clase, ruralidad, enfermedad mental), marcos teóricos (OMS, determinación social), rutas concretas problematizadas y reflexión ética sin paternalismo.
+Evidencia que mostraré: pregunta 5, el dilema del litio, la afiliación de oficio y el relevo para la madre.</textarea></div><p class="evnote">Nota estimada <strong id="nota">—</strong> de 5,0</p></div>
+<label class="field"><span>Lo que me llevo de este caso (borrador para ajustar)</span><textarea rows="3" data-store="c-aprendi" placeholder="">BORRADOR PARA AJUSTAR
+
+Este caso me enseñó que detrás de un «abandono terapéutico» casi siempre hay barreras: una EPS que no entrega, exámenes que tardan meses, una mujer que cuida a dos personas mientras está enferma y un barrio que la llama «loca». Aprendí que la EPOC no es solo de fumadores y que la leña de la infancia también cuenta; que el litio protege del suicidio pero exige un sistema que lo monitoree; y que el tabaco conecta todo el caso.
+
+Como médico general voy a: preguntar siempre de forma directa por ideación suicida; revisar interacciones antes de formular; enseñar los inhaladores con demostración y verificación; preguntar quién cuida a la cuidadora; y documentar y gestionar las barreras en lugar de escribir «no adherente» en la historia clínica.</textarea></label></div></section>
+<section class="part coral" id="participaciones" data-part="participaciones"><header class="opener"><div class="opnum">03</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg><h1>Participaciones para destacar</h1><p>Tipos de intervención, preguntas, perlas, productos y frases de rescate</p></div></header><div class="prose"><h2 id="a-como">Cómo participar para destacar</h2>
+<p>Destacar en un ABP no depende de hablar más, sino de hacer intervenciones de distinto tipo en el momento justo. El tutor recuerda a quien conectó, cuestionó y sintetizó, no a quien repitió datos.</p>
+<h3>Los seis tipos de intervención que suman puntos</h3>
+<div class="g-types"><article class="card type"><div class="cardtop"><h4>Aportar un dato con fuente</h4><span class="chip">D1</span></div><p>Información precisa y citada.</p><p class="ex">«Según GOLD 2026, basta una exacerbación moderada para el grupo E.»</p></article><article class="card type"><div class="cardtop"><h4>Conectar</h4><span class="chip">D2</span></div><p>Unir dos ideas o dos dimensiones.</p><p class="ex">«Esto se relaciona con lo que dijo Ana: cuidar de noche puede desencadenar episodios.»</p></article><article class="card type"><div class="cardtop"><h4>Cuestionar un supuesto</h4><span class="chip">D4</span></div><p>Mostrar lo que el grupo da por hecho.</p><p class="ex">«¿Es abandono o es una barrera de acceso?»</p></article><article class="card type"><div class="cardtop"><h4>Sintetizar</h4><span class="chip">D3</span></div><p>Resumir en un esquema o idea superior.</p><p class="ex">«Tres problemas urgentes y tres crónicos, unidos por el tabaco.»</p></article><article class="card type"><div class="cardtop"><h4>Abrir la mirada social o ética</h4><span class="chip">D5</span></div><p>Determinantes, género, sistema, dilemas.</p><p class="ex">«¿Quién cuida a la cuidadora?»</p></article><article class="card type"><div class="cardtop"><h4>Incluir a otros</h4><span class="chip">D3</span></div><p>Dar la palabra, retomar, reconocer.</p><p class="ex">«Juan, tú estudiaste el litio, ¿qué piensas?»</p></article></div>
+
+<h3>Tu marcador de participación</h3>
+<p>Durante la sesión, toca cada tipo cuando lo hagas. Al final verás si tu participación fue variada y equilibrada.</p>
+<div class="marcador" id="marcador"><div class="mtabs" role="tablist"><button type="button" role="tab" data-ses="1" class="on">Sesión 1</button><button type="button" role="tab" data-ses="2">Sesión 2</button><button type="button" class="mreset" id="mreset">Reiniciar</button></div><div class="mgrid"><button type="button" class="mbtn" data-type="dato"><span class="mlabel">Aporté un dato con fuente</span><span class="mdim">D1</span><span class="mcount" data-count="dato">0</span></button><button type="button" class="mbtn" data-type="conecte"><span class="mlabel">Conecté dos ideas</span><span class="mdim">D2</span><span class="mcount" data-count="conecte">0</span></button><button type="button" class="mbtn" data-type="cuestione"><span class="mlabel">Cuestioné un supuesto</span><span class="mdim">D4</span><span class="mcount" data-count="cuestione">0</span></button><button type="button" class="mbtn" data-type="sintetice"><span class="mlabel">Sinteticé o propuse un esquema</span><span class="mdim">D3</span><span class="mcount" data-count="sintetice">0</span></button><button type="button" class="mbtn" data-type="social"><span class="mlabel">Traje lo social o lo ético</span><span class="mdim">D5</span><span class="mcount" data-count="social">0</span></button><button type="button" class="mbtn" data-type="inclui"><span class="mlabel">Incluí a un compañero</span><span class="mdim">D3</span><span class="mcount" data-count="inclui">0</span></button></div><p class="mmsg" id="mmsg">Toca un tipo cada vez que lo hagas.</p></div>
+<h3>Tu meta en cada sesión</h3>
+<ul>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-1"><span>Aclarar al menos un término en el paso 1</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-2"><span>Aportar dos datos con fuente</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-3"><span>Hacer dos conexiones entre dimensiones</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-4"><span>Plantear una pregunta problematizadora</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-5"><span>Traer una vez la mirada social o ética</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-6"><span>Retomar y nombrar el aporte de un compañero</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-7"><span>Invitar a hablar a alguien que no ha participado</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-8"><span>Proponer una síntesis o un esquema</span></label></li>
+<li class="task"><label><input type="checkbox" data-store="participaciones-task-9"><span>Reconocer algo que no sabes y convertirlo en objetivo</span></label></li>
+</ul>
+<h3>Reglas de oro</h3>
+<ol>
+<li>Calidad antes que cantidad: una intervención cada 10–15 minutos es un buen ritmo.</li>
+<li>Empieza con un dato del caso: «Doña Blanca tiene TFG 52, entonces…».</li>
+<li>Termina con una pregunta o una propuesta.</li>
+<li>Nombra a tus compañeros: muestra que escuchas.</li>
+<li>Si te equivocas, corrígete en voz alta: es pensamiento crítico.</li>
+<li>Cita la fuente con año: «GOLD 2027», «CANMAT 2018».</li>
+<li>Evita juicios sobre la paciente; habla de barreras y contextos.</li>
+<li>Mira al grupo, no solo al tutor; toma notas visibles.</li>
+<li>No leas: lleva palabras clave.</li>
+<li>En el cierre, autoevalúate con un ejemplo concreto.</li>
+</ol>
+<h2 id="a-preguntas">Preguntas que puedes hacer al grupo</h2>
+<p>Una buena pregunta vale tanto como una buena respuesta: abre el caso y muestra que piensas (D4). Marca las que uses en cada sesión.</p>
+<h3>Respiratorio</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-7"><span class="asktext">¿Podemos llamarla EPOC si nunca se hizo espirometría? ¿Qué diagnóstico escribiríamos hoy?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-8"><span class="asktext">¿Su disnea actual es su basal o una exacerbación que no resolvió del todo?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-9"><span class="asktext">¿Cuánto pesa la leña de su infancia frente a los 34 paquetes-año? ¿Cambia el tratamiento?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-10"><span class="asktext">¿Los criterios de oxígeno, definidos a nivel del mar, sirven igual a 1.500 m o en la ladera?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-11"><span class="asktext">¿Qué inhalador puede usar bien una persona con tercero de primaria y temblor?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-12"><span class="asktext">¿Vale la pena el corticoide inhalado sin conocer los eosinófilos y con osteoporosis?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-13"><span class="asktext">¿Cómo hacemos rehabilitación si no hay programa cerca y vive a más de 100 escalones?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-14"><span class="asktext">¿La poliglobulia es solo por hipoxemia o también por el cigarrillo y quizá apnea del sueño?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label></div>
+
+<h3>Salud mental y litio</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-15"><span class="asktext">¿Cómo sabemos que es depresión bipolar y no unipolar? ¿Qué criterio lo define?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-16"><span class="asktext">¿«Días que no me levanto y otros que no paro» son rasgos mixtos o ciclación rápida?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-17"><span class="asktext">Si dice que dejó el litio, ¿por qué tiene litemia de 0,4?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-18"><span class="asktext">¿El «embotamiento» era del litio, del hipotiroidismo o de la depresión misma?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-19"><span class="asktext">¿Sigue siendo el litio la mejor opción con TFG 52 y losartán? ¿Qué perdemos sin él?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-20"><span class="asktext">¿Cómo elegimos entre litio y quetiapina con síndrome metabólico y osteoporosis?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-21"><span class="asktext">¿Qué hacemos en el primer nivel mientras llega psiquiatría en tres meses?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-22"><span class="asktext">¿Cómo se relaciona la agregación familiar de su vereda con la genética del TAB en Antioquia?</span><span class="askfoot"><span class="chip">D1</span><span class="used">La usé</span></span></label></div>
+
+<h3>Riesgo suicida</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-23"><span class="asktext">¿«Sería mejor no despertar» es ideación pasiva o activa? ¿Cómo lo preguntamos?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-24"><span class="asktext">¿Qué pesa más: el hermano que se suicidó, la depresión sin tratamiento o el aislamiento?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-25"><span class="asktext">¿Cómo restringimos el acceso al litio sin quitarle autonomía?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-26"><span class="asktext">¿Cuidar a su nieto y a su madre la protege o la sobrecarga? ¿Ambas?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-27"><span class="asktext">¿Cuándo dejaría de ser manejo ambulatorio y pasaría a urgencias?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label></div>
+
+<h3>Tabaco</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-28"><span class="asktext">Si el cigarrillo es «lo único que la calma», ¿qué le ofrecemos antes de pedirle que lo deje?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-29"><span class="asktext">¿En qué etapa de cambio está y qué intervención corresponde?</span><span class="askfoot"><span class="chip">D1</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-30"><span class="asktext">¿Es seguro usar vareniclina o bupropión en una persona con TAB?</span><span class="askfoot"><span class="chip">D1</span><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-31"><span class="asktext">¿Qué le pasa a la cafeína y a ciertos psicofármacos cuando deja de fumar?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-32"><span class="asktext">¿Aceptaríamos como meta que solo deje de fumar dentro de la casa?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label></div>
+
+<h3>Comorbilidades</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-33"><span class="asktext">¿Los ruidos arrítmicos pueden ser taquicardia auricular multifocal o efecto del salbutamol?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-34"><span class="asktext">¿El hipotiroidismo explica parte de la depresión? ¿Lo tratamos con TSH menor de 10?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-35"><span class="asktext">¿Descartamos hiperparatiroidismo por litio antes de culpar a la menopausia de la osteoporosis?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-36"><span class="asktext">¿Su ERC es por litio, por HTA o por ambos? ¿Cómo lo confirmamos?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-37"><span class="asktext">¿Cuál antihipertensivo es más seguro si vamos a usar litio?</span><span class="askfoot"><span class="chip">D2</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-38"><span class="asktext">¿Las calculadoras de riesgo cardiovascular funcionan en EPOC y enfermedad mental grave?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label></div>
+
+<h3>Determinantes y sistema de salud</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-39"><span class="asktext">¿Hablamos de abandono terapéutico o de barreras de acceso?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-40"><span class="asktext">¿Qué pasa con nuestro plan si la EPS no entrega los inhaladores?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-41"><span class="asktext">¿Quién cuida a la cuidadora? ¿Y a su madre si ella se hospitaliza?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-42"><span class="asktext">¿Cómo influye su escolaridad en cada indicación que damos?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-43"><span class="asktext">¿Qué tan grave es la afiliación vencida y cómo se resuelve hoy mismo?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-44"><span class="asktext">¿Por qué dejó el grupo de oración? ¿Podemos usar esa red en el plan?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-45"><span class="asktext">¿El estigma del barrio le impide consultar? ¿El sistema lo reproduce?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-46"><span class="asktext">¿La violencia de pareja que vivió sigue presente de alguna forma?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label></div>
+
+<h3>Ética</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-47"><span class="asktext">Vino «obligada» por su hija: ¿cómo respetamos su autonomía?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-48"><span class="asktext">¿Qué le podemos contar a la hija sin romper la confidencialidad?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-49"><span class="asktext">¿Es ético reiniciar litio si no podemos medir litemias a tiempo?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-50"><span class="asktext">¿Tiene capacidad para decidir estando deprimida? ¿Cómo lo evaluamos?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-51"><span class="asktext">¿Qué obligación tenemos con el nieto que respira humo en casa?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-52"><span class="asktext">¿Dónde termina la responsabilidad del médico y empieza la del sistema?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label></div>
+
+<h3>Evidencia y fuentes</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-53"><span class="asktext">¿Las guías incluyeron mujeres latinoamericanas, con EPOC por biomasa, en altitud?</span><span class="askfoot"><span class="chip">D1</span><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-54"><span class="asktext">¿Qué cambió entre GOLD 2025, 2026 y 2027 que afecte a esta paciente?</span><span class="askfoot"><span class="chip">D1</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-55"><span class="asktext">¿Nuestra fuente es una guía con método GRADE o una revisión narrativa?</span><span class="askfoot"><span class="chip">D1</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-56"><span class="asktext">¿Hay guía colombiana para esto? ¿Coincide con la internacional?</span><span class="askfoot"><span class="chip">D1</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-57"><span class="asktext">¿Qué no sabemos todavía que cambiaría la decisión?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label></div>
+
+<h3>Preguntas que reconfiguran el caso</h3>
+<div class="g-asks"><label class="card ask"><input type="checkbox" data-store="ask-58"><span class="asktext">Si el sistema funcionara perfectamente, ¿estaría así de enferma?</span><span class="askfoot"><span class="chip">D4</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-59"><span class="asktext">¿Estamos tratando enfermedades o a una persona? ¿Qué quiere ella para su vida?</span><span class="askfoot"><span class="chip">D2</span><span class="chip">D5</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-60"><span class="asktext">¿La pregunta orientadora es solo médica o es intersectorial?</span><span class="askfoot"><span class="chip">D4</span><span class="used">La usé</span></span></label><label class="card ask"><input type="checkbox" data-store="ask-61"><span class="asktext">¿Qué le diríamos al sistema de salud si pudiéramos escribirle una carta sobre este caso?</span><span class="askfoot"><span class="chip">D5</span><span class="used">La usé</span></span></label></div>
+
+<h2 id="a-perlas">Perlas que demuestran preparación</h2>
+<p>Una perla es un dato preciso, poco obvio y útil. Dicha en el momento justo y con su fuente, sube tu nivel en D1 y D2. Elige cinco o seis y verifícalas en texto completo.</p>
+<div class="g-pearls"><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Desde GOLD 2026 basta una exacerbación moderada para el grupo E</p><dl><dt>Cuándo</dt><dd>Al estadificar</dd><dt>Fuente</dt><dd>GOLD 2026</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">GOLD 2027 incluye retos globales: falta de espirometría, inhaladores inaccesibles, distancia a especialistas</p><dl><dt>Cuándo</dt><dd>Al hablar de barreras</dd><dt>Fuente</dt><dd>GOLD 2027</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">La «nueva narrativa» de GOLD: la EPOC no es solo de hombres fumadores</p><dl><dt>Cuándo</dt><dd>Cuando alguien diga «es que fuma»</dd><dt>Fuente</dt><dd>GOLD 2027</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Su gradiente A–a calculado a la altitud de Medellín es casi normal</p><dl><dt>Cuándo</dt><dd>Al interpretar los gases</dd><dt>Fuente</dt><dd>Cálculo con Pb ≈ 640 mmHg</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El oxímetro no distingue la carboxihemoglobina: en fumadores sobrestima la oxigenación</p><dl><dt>Cuándo</dt><dd>Al hablar de poliglobulia</dd><dt>Fuente</dt><dd>Fisiología respiratoria</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El humo induce CYP1A2: al dejar de fumar suben olanzapina, clozapina y cafeína, no el litio</p><dl><dt>Cuándo</dt><dd>Al hablar de cesación</dd><dt>Fuente</dt><dd>Farmacología clínica</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">En EAGLES, la vareniclina no aumentó eventos neuropsiquiátricos frente a placebo en trastorno mental</p><dl><dt>Cuándo</dt><dd>Al elegir fármaco de cesación</dd><dt>Fuente</dt><dd>Anthenelli et al., Lancet 2016</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El litio es el único fármaco con efecto antisuicida consistente en metaanálisis</p><dl><dt>Cuándo</dt><dd>Al discutir el estabilizador</dd><dt>Fuente</dt><dd>Cipriani et al., BMJ 2013</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El litio puede causar hiperparatiroidismo con hipercalcemia</p><dl><dt>Cuándo</dt><dd>Al ver la osteoporosis</dd><dt>Fuente</dt><dd>Revisiones sobre litio</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">IECA, ARA II, tiazidas y AINE suben la litemia; el amlodipino es más seguro</p><dl><dt>Cuándo</dt><dd>Al hablar de la HTA</dd><dt>Fuente</dt><dd>Farmacología del litio</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El hipotiroidismo, incluso subclínico, se asocia con ciclación rápida</p><dl><dt>Cuándo</dt><dd>Al ver la TSH</dd><dt>Fuente</dt><dd>Literatura sobre TAB</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">La prednisolona de una exacerbación puede precipitar manía</p><dl><dt>Cuándo</dt><dd>Al hablar de exacerbaciones</dd><dt>Fuente</dt><dd>Farmacología clínica</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">La privación de sueño desencadena manía: cuidar de noche es un riesgo biológico</p><dl><dt>Cuándo</dt><dd>Al conectar cuidado y TAB</dd><dt>Fuente</dt><dd>Neurobiología circadiana</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Preguntar directamente por suicidio no lo induce</p><dl><dt>Cuándo</dt><dd>Si alguien duda en preguntar</dd><dt>Fuente</dt><dd>Evaluación del riesgo</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">La restricción de medios letales es de las intervenciones más efectivas</p><dl><dt>Cuándo</dt><dd>Al hacer el plan de seguridad</dd><dt>Fuente</dt><dd>OMS, mhGAP</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">La IPS puede hacer afiliación de oficio a quien no está afiliado</p><dl><dt>Cuándo</dt><dd>Al ver la afiliación vencida</dd><dt>Fuente</dt><dd>Decreto 064 de 2020</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Ley de cuidados inversos: quien más necesita atención la recibe menos</p><dl><dt>Cuándo</dt><dd>Al hablar de inequidad</dd><dt>Fuente</dt><dd>Tudor Hart, 1971</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Familias antioqueñas con TAB han sido estudiadas en genética psiquiátrica</p><dl><dt>Cuándo</dt><dd>Al ver la vereda con varios casos</dd><dt>Fuente</dt><dd>Grupos de la UdeA</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">El intento de suicidio es de notificación obligatoria al SIVIGILA</p><dl><dt>Cuándo</dt><dd>Al hablar de rutas</dd><dt>Fuente</dt><dd>Instituto Nacional de Salud</dd></dl></article><article class="card pearl"><span class="dot" aria-hidden="true"></span><p class="pt">Perímetro de 86 cm: supera el corte de 80 cm de la IDF para latinoamericanas</p><dl><dt>Cuándo</dt><dd>Al hablar de síndrome metabólico</dd><dt>Fuente</dt><dd>IDF</dd></dl></article></div>
+
+<h2 id="a-productos">Productos propios que puedes llevar</h2>
+<p>La rúbrica pide en D1 nivel 4 «productos propios que faciliten el aprendizaje del grupo». Lleva uno, de una sola página, y ofrécelo cuando sirva: «Hice esta matriz para ordenar lo que encontramos; ¿la revisamos juntos?».</p>
+<div class="g-products"><article class="card product"><h4>Mapa sindémico</h4><p class="lead">Cómo se potencian EPOC, TAB, tabaco, pobreza y cuidado</p><dl><dt>Cómo</dt><dd>La paciente al centro, seis bloques y flechas con una palabra que explique cada relación</dd><dt>Cuándo</dt><dd>Paso 4 de la sesión 1</dd></dl></article><article class="card product"><h4>Matriz del estabilizador</h4><p class="lead">Litio, quetiapina, lamotrigina y lurasidona frente a sus problemas</p><dl><dt>Cómo</dt><dd>Filas = fármacos; columnas = antisuicida, riñón, metabolismo, hueso, monitoreo, disponibilidad; semáforo</dd><dt>Cuándo</dt><dd>Sesión 2, al elegir tratamiento</dd></dl></article><article class="card product"><h4>Línea de vida</h4><p class="lead">Su biografía como determinante</p><dl><dt>Cómo</dt><dd>Hitos (vereda, leña, migración, violencia, diagnóstico) y, debajo, cómo se expresan hoy</dd><dt>Cuándo</dt><dd>Al hablar de determinantes</dd></dl></article><article class="card product"><h4>Familiograma y ecomapa</h4><p class="lead">Herencia de TAB y EPOC, suicidio del hermano, red de cuidado</p><dl><dt>Cómo</dt><dd>Genograma estándar; alrededor iglesia, EPS, trabajo, vecinos con líneas fuertes o débiles</dd><dt>Cuándo</dt><dd>Al ver los antecedentes</dd></dl></article><article class="card product"><h4>Tabla de interacciones</h4><p class="lead">Qué sube o baja la litemia y qué cambia al dejar de fumar</p><dl><dt>Cómo</dt><dd>Dos columnas, con lo que aplica a ella resaltado</dd><dt>Cuándo</dt><dd>Al hablar de HTA o cesación</dd></dl></article><article class="card product"><h4>Algoritmo de riesgo suicida</h4><p class="lead">De la pregunta directa al plan</p><dl><dt>Cómo</dt><dd>Preguntar → C-SSRS → nivel → plan de seguridad o urgencias → seguimiento</dd><dt>Cuándo</dt><dd>Cuando se hable de ideación</dd></dl></article><article class="card product"><h4>Plan por horizontes</h4><p class="lead">Hoy, una semana, un mes, tres meses</p><dl><dt>Cómo</dt><dd>Cuatro columnas con acciones, metas y responsable</dd><dt>Cuándo</dt><dd>Cierre de la sesión 2</dd></dl></article><article class="card product"><h4>Mapa de rutas y barreras</h4><p class="lead">Cada ruta con su obstáculo real</p><dl><dt>Cómo</dt><dd>Ruta, barrera para Doña Blanca y quién acompaña</dd><dt>Cuándo</dt><dd>Al hablar del sistema</dd></dl></article></div>
+
+<h2 id="a-rescate">Frases de rescate</h2>
+<p>Todos se quedan en blanco o se equivocan alguna vez. Reconocerlo con calma es pensamiento crítico y honestidad.</p>
+<h3>Cuando no sabes la respuesta</h3>
+<blockquote class="line"><p>«No lo tengo claro y no quiero inventarlo. Propongo dejarlo como objetivo; me ofrezco a buscarlo.»</p></blockquote>
+
+<blockquote class="line"><p>«Lo que sé es esto… pero me falta saber si aplica con ERC. ¿Alguien lo revisó?»</p></blockquote>
+
+<blockquote class="line"><p>«Tengo una hipótesis, aunque no estoy seguro: … ¿Qué opinan?»</p></blockquote>
+
+<h3>Cuando te equivocas</h3>
+<blockquote class="line"><p>«Corrijo lo que dije: el corte es 0,70, no 0,80. Gracias por señalarlo.»</p></blockquote>
+
+<blockquote class="line"><p>«Tienes razón, no había tenido en cuenta la función renal. Eso cambia mi propuesta así: …»</p></blockquote>
+
+<h3>Cuando el tutor te corrige o pregunta algo difícil</h3>
+<blockquote class="line"><p>«Gracias. Para entenderlo mejor: ¿lo que plantea es que…?»</p></blockquote>
+
+<blockquote class="line"><p>«Déjeme pensarlo un momento.»</p><div class="chips"><span class="chip">Un silencio breve se ve como reflexión.</span></div></blockquote>
+
+<blockquote class="line"><p>«Lo reviso en la guía y lo traigo a la próxima sesión.»</p></blockquote>
+
+<h3>Cuando alguien dice algo que consideras incorrecto</h3>
+<blockquote class="line"><p>«Tengo entendido algo distinto; según GOLD 2026… ¿Lo revisamos juntos?»</p></blockquote>
+
+<blockquote class="line"><p>«Es un punto interesante; ¿de qué fuente viene? Quisiera contrastarlo con lo que encontré.»</p></blockquote>
+
+<h3>Cuando no has hablado en un rato</h3>
+<blockquote class="line"><p>«Quiero retomar lo que dijo María hace un momento, porque se conecta con…»</p></blockquote>
+
+<blockquote class="line"><p>«Propongo hacer un resumen de lo que llevamos, para no perder ideas.»</p></blockquote>
+
+<h3>Cuando estás nervioso</h3>
+<p>Respira, mira tus palabras clave y empieza con un dato del caso: «Doña Blanca tiene…». Una frase de arranque preparada evita bloquearse.</p></div></section>
+<section class="part oxy" id="teoria" data-part="teoria"><header class="opener"><div class="opnum">04</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><h1>Teoría ampliada</h1><p>Fisiopatología, farmacología, modelos y marcos</p></div></header><div class="prose"><h2 id="t-abp">ABP y medicina basada en la evidencia</h2>
 <p>El ABP evalúa tanto el contenido como el proceso: saber buscar, valorar y compartir evidencia vale tanto como saber EPOC o litio (dimensiones 1, 3 y 4).</p>
 <h3>Origen y fundamentos</h3>
 <ul>
@@ -1989,7 +2446,7 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 </tbody>
 </table></div>
 <p>Una reflexión ética de nivel 4 reconoce dilemas sin solución limpia, explicita qué valor se prioriza y por qué, y acepta los límites del médico y del sistema.</p></div></section>
-<section class="part mood" id="guiones"><header class="parthead"><h1>Guiones para la sesión</h1><p>Frases listas para cada paso y juego de roles</p></header><div class="prose"><h2 id="g-s1">Guion de la sesión 1</h2>
+<section class="part mood" id="guiones" data-part="guiones"><header class="opener"><div class="opnum">05</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h5v5H7l-2 4z"/><path d="M14 7h5v5h-3l-2 4z"/></svg><h1>Guiones para la sesión</h1><p>Frases listas para cada paso y juego de roles</p></div></header><div class="prose"><h2 id="g-s1">Guion de la sesión 1</h2>
 <p>Frases pensadas para decirse en voz alta; adáptalas a tu forma de hablar. Cada una apunta a una dimensión de la rúbrica.</p>
 <h3>Apertura (5 min)</h3>
 <p>Si eres moderador:</p>
@@ -2074,7 +2531,7 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 <blockquote class="line"><p>«Si tuviera que resumir el caso en una frase: la enfermedad de Doña Blanca es biológica, pero su evolución depende sobre todo de lo social y del sistema. El médico de primer nivel puede hacer mucho, pero no solo.»</p><div class="chips"><span class="chip">D4</span><span class="chip">D5</span></div></blockquote>
 
 <h2 id="g-clinicos">Guiones clínicos para juego de roles</h2>
-<p>Muchos tutores piden «¿cómo se lo dirían a la paciente?». Lenguaje sencillo para alguien que cursó hasta tercero de primaria.</p>
+<p>Es probable que en la sesión te pidan «¿cómo se lo dirías a la paciente?». Estos guiones te ayudan a pasar de la teoría a una conversación real, con lenguaje sencillo. Practícalos en voz alta con un compañero.</p>
 <h3>Explorar la ideación suicida</h3>
 <blockquote class="line"><p>«Doña Blanca, usted me dijo que a veces piensa que sería mejor no despertar. Gracias por contármelo; es importante. Muchas personas así de cansadas tienen esos pensamientos. ¿Me deja hacerle unas preguntas?»</p></blockquote>
 
@@ -2181,7 +2638,7 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 <blockquote class="line"><p>«Gracias. ¿Me podría dar un ejemplo de cuándo hice eso, para corregirlo?»</p></blockquote>
 
 <blockquote class="line"><p>«Para la próxima sesión voy a… ¿Le parece que eso responde a lo que me plantea?»</p></blockquote></div></section>
-<section class="part ochre" id="preguntas"><header class="parthead"><h1>Banco de preguntas del tutor</h1><p>54 preguntas en cuatro niveles, con respuesta modelo</p></header><div class="prose"><h2 id="p-uso">Cómo usar el banco</h2>
+<section class="part ochre" id="preguntas" data-part="preguntas"><header class="opener"><div class="opnum">06</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 16.5v.5"/></svg><h1>Practica: lo que te pueden preguntar</h1><p>54 preguntas en cuatro niveles, con respuesta modelo</p></div></header><div class="prose"><h2 id="p-uso">Cómo usar el banco</h2>
 <p>Las preguntas suben en cuatro niveles que imitan la rúbrica: quien solo responde el nivel 1 queda en «insuficiente» o «en desarrollo»; los niveles 3 y 4 distinguen al competente del sobresaliente. Abre cada respuesta solo después de intentarla en voz alta y marca las que ya dominas.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -2221,63 +2678,117 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 </table></div>
 <p>Técnica para cualquier pregunta: dato del caso → concepto → evidencia → implicación para el plan → limitación.</p>
 <h2 id="p-n1">Nivel 1 · Conceptos básicos</h2>
-<details class="qa" data-level="1" id="q-1-1"><summary><span class="qnum">1.1</span><span class="qtext">¿Cómo se define la EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Enfermedad pulmonar heterogénea con síntomas respiratorios crónicos (disnea, tos, expectoración, exacerbaciones) por alteraciones de la vía aérea o de los alvéolos, que causan obstrucción persistente y a menudo progresiva al flujo aéreo (GOLD).</p><label class="mastered"><input type="checkbox" data-store="q-1-1"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-2"><summary><span class="qnum">1.2</span><span class="qtext">¿Qué confirma el diagnóstico de EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Espirometría posbroncodilatador con VEF₁/CVF &lt; 0,70 en una persona con síntomas o exposición. Posbroncodilatador significa medir tras inhalar un broncodilatador, para separar la obstrucción fija de la reversible.</p><label class="mastered"><input type="checkbox" data-store="q-1-2"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-3"><summary><span class="qnum">1.3</span><span class="qtext">¿Cómo se clasifica la EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Gravedad por VEF₁: GOLD 1 ≥ 80 %, GOLD 2 50–79 %, GOLD 3 30–49 %, GOLD 4 &lt; 30 %. Grupos: A (pocos síntomas, sin exacerbaciones), B (mMRC ≥ 2 o CAT ≥ 10), E (≥ 1 exacerbación moderada o grave en el último año, desde GOLD 2026).</p><label class="mastered"><input type="checkbox" data-store="q-1-3"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-4"><summary><span class="qnum">1.4</span><span class="qtext">¿Qué es una exacerbación de EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Empeoramiento de la disnea, la tos o el esputo en menos de 14 días. Leve: solo broncodilatadores de corta acción; moderada: añade corticoide oral o antibiótico; grave: hospitalización o urgencias.</p><label class="mastered"><input type="checkbox" data-store="q-1-4"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-5"><summary><span class="qnum">1.5</span><span class="qtext">¿Cómo se calculan los paquetes-año?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>(Cigarrillos al día ÷ 20) × años fumando. Doña Blanca: (15 ÷ 20) × 46 ≈ 34 paquetes-año.</p><label class="mastered"><input type="checkbox" data-store="q-1-5"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-6"><summary><span class="qnum">1.6</span><span class="qtext">¿Qué define el TAB tipo I y cómo se diferencia del tipo II?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TAB I: al menos un episodio maníaco (≥ 1 semana o cualquier duración si requiere hospitalización) con ánimo elevado o irritable y ≥ 3 síntomas (≥ 4 si solo irritable): grandiosidad, menos sueño, verborrea, fuga de ideas, distraibilidad, más actividad, conductas de riesgo. TAB II: hipomanía (≥ 4 días, sin hospitalización ni psicosis) más un episodio depresivo mayor.</p><label class="mastered"><input type="checkbox" data-store="q-1-6"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-7"><summary><span class="qnum">1.7</span><span class="qtext">¿Cuáles son los criterios de episodio depresivo mayor?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>≥ 5 de 9 síntomas durante ≥ 2 semanas, uno de ellos ánimo deprimido o anhedonia: peso o apetito, sueño, psicomotricidad, fatiga, culpa, concentración, ideas de muerte; con malestar o disfunción.</p><label class="mastered"><input type="checkbox" data-store="q-1-7"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-8"><summary><span class="qnum">1.8</span><span class="qtext">¿Cuál es el rango terapéutico del litio y cuándo se mide?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>0,6–1,2 mEq/L (en mayores de 60 suele buscarse 0,6–0,8). Se mide 12 horas después de la última dosis, 5–7 días después de iniciar o cambiar la dosis.</p><label class="mastered"><input type="checkbox" data-store="q-1-8"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-9"><summary><span class="qnum">1.9</span><span class="qtext">¿Cuáles son los signos de toxicidad por litio?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Gastrointestinales (vómito, diarrea), neurológicos (temblor grueso, ataxia, disartria, confusión, mioclonías, convulsiones) y cardíacos. Desencadenantes: deshidratación, AINE, IECA/ARA II, tiazidas, insuficiencia renal.</p><label class="mastered"><input type="checkbox" data-store="q-1-9"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-10"><summary><span class="qnum">1.10</span><span class="qtext">¿Qué es el hipotiroidismo subclínico?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TSH elevada con T4 libre normal. Puede ser transitorio; se repite en 6–12 semanas y se miden anti-TPO.</p><label class="mastered"><input type="checkbox" data-store="q-1-10"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-11"><summary><span class="qnum">1.11</span><span class="qtext">¿Qué es la eritrocitosis secundaria?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Aumento de glóbulos rojos (en mujer, Hb &gt; 16 g/dL o Hto &gt; 48 %) por un estímulo externo a la médula: hipoxemia, tabaco, apnea del sueño, tumores productores de eritropoyetina. Se diferencia de la policitemia vera (JAK2).</p><label class="mastered"><input type="checkbox" data-store="q-1-11"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-12"><summary><span class="qnum">1.12</span><span class="qtext">¿Qué son los determinantes sociales de la salud?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen, moldeadas por la distribución del poder y los recursos. La OMS distingue estructurales e intermedios.</p><label class="mastered"><input type="checkbox" data-store="q-1-12"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-13"><summary><span class="qnum">1.13</span><span class="qtext">¿Qué es el régimen subsidiado?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El régimen para personas sin capacidad de pago, financiado con recursos públicos y asignado según el SISBÉN. Da derecho al mismo plan de beneficios que el contributivo.</p><label class="mastered"><input type="checkbox" data-store="q-1-13"> La domino</label></div></details>
-<details class="qa" data-level="1" id="q-1-14"><summary><span class="qnum">1.14</span><span class="qtext">¿Qué mide la escala de Columbia (C-SSRS)?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>La gravedad de la ideación y la conducta suicida. Ítem 1: deseo de morir; ítem 2: pensamientos activos inespecíficos; ítems 3–5: método, intención y plan.</p><label class="mastered"><input type="checkbox" data-store="q-1-14"> La domino</label></div></details>
+<details class="qa lv1" id="q-1-1"><summary><span class="qnum">1.1</span><span class="qtext">¿Cómo se define la EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Enfermedad pulmonar heterogénea con síntomas respiratorios crónicos (disnea, tos, expectoración, exacerbaciones) por alteraciones de la vía aérea o de los alvéolos, que causan obstrucción persistente y a menudo progresiva al flujo aéreo (GOLD).</p><label class="mastered"><input type="checkbox" data-store="q-1-1"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-2"><summary><span class="qnum">1.2</span><span class="qtext">¿Qué confirma el diagnóstico de EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Espirometría posbroncodilatador con VEF₁/CVF &lt; 0,70 en una persona con síntomas o exposición. Posbroncodilatador significa medir tras inhalar un broncodilatador, para separar la obstrucción fija de la reversible.</p><label class="mastered"><input type="checkbox" data-store="q-1-2"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-3"><summary><span class="qnum">1.3</span><span class="qtext">¿Cómo se clasifica la EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Gravedad por VEF₁: GOLD 1 ≥ 80 %, GOLD 2 50–79 %, GOLD 3 30–49 %, GOLD 4 &lt; 30 %. Grupos: A (pocos síntomas, sin exacerbaciones), B (mMRC ≥ 2 o CAT ≥ 10), E (≥ 1 exacerbación moderada o grave en el último año, desde GOLD 2026).</p><label class="mastered"><input type="checkbox" data-store="q-1-3"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-4"><summary><span class="qnum">1.4</span><span class="qtext">¿Qué es una exacerbación de EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Empeoramiento de la disnea, la tos o el esputo en menos de 14 días. Leve: solo broncodilatadores de corta acción; moderada: añade corticoide oral o antibiótico; grave: hospitalización o urgencias.</p><label class="mastered"><input type="checkbox" data-store="q-1-4"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-5"><summary><span class="qnum">1.5</span><span class="qtext">¿Cómo se calculan los paquetes-año?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>(Cigarrillos al día ÷ 20) × años fumando. Doña Blanca: (15 ÷ 20) × 46 ≈ 34 paquetes-año.</p><label class="mastered"><input type="checkbox" data-store="q-1-5"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-6"><summary><span class="qnum">1.6</span><span class="qtext">¿Qué define el TAB tipo I y cómo se diferencia del tipo II?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TAB I: al menos un episodio maníaco (≥ 1 semana o cualquier duración si requiere hospitalización) con ánimo elevado o irritable y ≥ 3 síntomas (≥ 4 si solo irritable): grandiosidad, menos sueño, verborrea, fuga de ideas, distraibilidad, más actividad, conductas de riesgo. TAB II: hipomanía (≥ 4 días, sin hospitalización ni psicosis) más un episodio depresivo mayor.</p><label class="mastered"><input type="checkbox" data-store="q-1-6"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-7"><summary><span class="qnum">1.7</span><span class="qtext">¿Cuáles son los criterios de episodio depresivo mayor?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>≥ 5 de 9 síntomas durante ≥ 2 semanas, uno de ellos ánimo deprimido o anhedonia: peso o apetito, sueño, psicomotricidad, fatiga, culpa, concentración, ideas de muerte; con malestar o disfunción.</p><label class="mastered"><input type="checkbox" data-store="q-1-7"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-8"><summary><span class="qnum">1.8</span><span class="qtext">¿Cuál es el rango terapéutico del litio y cuándo se mide?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>0,6–1,2 mEq/L (en mayores de 60 suele buscarse 0,6–0,8). Se mide 12 horas después de la última dosis, 5–7 días después de iniciar o cambiar la dosis.</p><label class="mastered"><input type="checkbox" data-store="q-1-8"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-9"><summary><span class="qnum">1.9</span><span class="qtext">¿Cuáles son los signos de toxicidad por litio?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Gastrointestinales (vómito, diarrea), neurológicos (temblor grueso, ataxia, disartria, confusión, mioclonías, convulsiones) y cardíacos. Desencadenantes: deshidratación, AINE, IECA/ARA II, tiazidas, insuficiencia renal.</p><label class="mastered"><input type="checkbox" data-store="q-1-9"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-10"><summary><span class="qnum">1.10</span><span class="qtext">¿Qué es el hipotiroidismo subclínico?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TSH elevada con T4 libre normal. Puede ser transitorio; se repite en 6–12 semanas y se miden anti-TPO.</p><label class="mastered"><input type="checkbox" data-store="q-1-10"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-11"><summary><span class="qnum">1.11</span><span class="qtext">¿Qué es la eritrocitosis secundaria?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Aumento de glóbulos rojos (en mujer, Hb &gt; 16 g/dL o Hto &gt; 48 %) por un estímulo externo a la médula: hipoxemia, tabaco, apnea del sueño, tumores productores de eritropoyetina. Se diferencia de la policitemia vera (JAK2).</p><label class="mastered"><input type="checkbox" data-store="q-1-11"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-12"><summary><span class="qnum">1.12</span><span class="qtext">¿Qué son los determinantes sociales de la salud?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen, moldeadas por la distribución del poder y los recursos. La OMS distingue estructurales e intermedios.</p><label class="mastered"><input type="checkbox" data-store="q-1-12"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-13"><summary><span class="qnum">1.13</span><span class="qtext">¿Qué es el régimen subsidiado?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El régimen para personas sin capacidad de pago, financiado con recursos públicos y asignado según el SISBÉN. Da derecho al mismo plan de beneficios que el contributivo.</p><label class="mastered"><input type="checkbox" data-store="q-1-13"> La domino</label></div></details>
+
+<details class="qa lv1" id="q-1-14"><summary><span class="qnum">1.14</span><span class="qtext">¿Qué mide la escala de Columbia (C-SSRS)?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>La gravedad de la ideación y la conducta suicida. Ítem 1: deseo de morir; ítem 2: pensamientos activos inespecíficos; ítems 3–5: método, intención y plan.</p><label class="mastered"><input type="checkbox" data-store="q-1-14"> La domino</label></div></details>
+
 <h2 id="p-n2">Nivel 2 · Aplicación al caso</h2>
-<details class="qa" data-level="2" id="q-2-1"><summary><span class="qnum">2.1</span><span class="qtext">¿Qué paraclínicos pediría en la primera consulta y por qué?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Espirometría posbroncodilatador, gases arteriales, Rx de tórax, hemograma con eosinófilos, alfa-1 antitripsina, litemia, TSH, creatinina, sodio y calcio, glucemia, HbA1c, lípidos, uroanálisis y albuminuria, EKG y DEXA. Escalas: C-SSRS, PHQ-9, MDQ, YMRS, mMRC, CAT, Fagerström.</p><label class="mastered"><input type="checkbox" data-store="q-2-1"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-2"><summary><span class="qnum">2.2</span><span class="qtext">¿En qué estadio GOLD y grupo está?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>VEF₁/CVF 0,58 confirma obstrucción; VEF₁ 46 % = GOLD 3. Con 2 exacerbaciones (1 hospitalizada), mMRC 3 y CAT 24: grupo E.</p><label class="mastered"><input type="checkbox" data-store="q-2-2"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-3"><summary><span class="qnum">2.3</span><span class="qtext">¿Qué tratamiento inhalado indicaría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>LABA + LAMA en un solo dispositivo, más salbutamol de rescate. La triple terapia depende de los eosinófilos (≥ 300/µL la favorece; &lt; 100/µL la desaconseja). No ICS a ciegas: neumonía y osteoporosis.</p><label class="mastered"><input type="checkbox" data-store="q-2-3"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-4"><summary><span class="qnum">2.4</span><span class="qtext">Interprete sus gases arteriales.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>pH 7,42, PaCO₂ 44, HCO₃⁻ 27: equilibrio normal. PaO₂ 62: hipoxemia leve sin hipercapnia, a interpretar con la altitud de Medellín.</p><label class="mastered"><input type="checkbox" data-store="q-2-4"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-5"><summary><span class="qnum">2.5</span><span class="qtext">¿Necesita oxígeno domiciliario?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Hoy no: no tiene PaO₂ ≤ 55 ni SatO₂ ≤ 88 %, ni PaO₂ 55–60 con Hto &gt; 55 %, edema o hipertensión pulmonar. Repetir en fase estable y buscar desaturación nocturna y con el esfuerzo.</p><label class="mastered"><input type="checkbox" data-store="q-2-5"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-6"><summary><span class="qnum">2.6</span><span class="qtext">¿Por qué tiene poliglobulia y qué haría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Por hipoxemia crónica y carboxihemoglobina del tabaco. Dejar de fumar, corregir la hipoxemia si cumple criterios, buscar apnea, ecocardiograma. Sin flebotomía: Hto &lt; 55 %.</p><label class="mastered"><input type="checkbox" data-store="q-2-6"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-7"><summary><span class="qnum">2.7</span><span class="qtext">¿Por qué es depresión bipolar y no unipolar?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Por la manía previa hospitalizada (TAB I), las temporadas «sin dormir», el MDQ positivo y la carga familiar. Cualquier episodio depresivo en TAB I es bipolar por definición.</p><label class="mastered"><input type="checkbox" data-store="q-2-7"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-8"><summary><span class="qnum">2.8</span><span class="qtext">¿Cuál es su riesgo suicida y qué hace hoy?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Moderado: ideación activa inespecífica sin método, intención ni plan, con muchos factores de riesgo y algunos protectores. Hoy: plan de seguridad, restricción de medios, líneas de ayuda, control en una semana, psiquiatría prioritaria.</p><label class="mastered"><input type="checkbox" data-store="q-2-8"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-9"><summary><span class="qnum">2.9</span><span class="qtext">Interprete la litemia de 0,4 mEq/L y el temblor.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Subterapéutica: sugiere toma intermitente. El temblor puede deberse al litio residual, al salbutamol, a la nicotina, a la ansiedad o a un temblor fisiológico exacerbado.</p><label class="mastered"><input type="checkbox" data-store="q-2-9"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-10"><summary><span class="qnum">2.10</span><span class="qtext">¿Qué significa la TFG de 52 para el litio?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>ERC probable G3a. El litio se elimina por el riñón y el losartán lo aumenta. Si se reinicia: dosis menor, meta 0,6–0,8, monitoreo frecuente, sin AINE ni tiazidas.</p><label class="mastered"><input type="checkbox" data-store="q-2-10"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-11"><summary><span class="qnum">2.11</span><span class="qtext">¿Trataría la TSH de 8,9?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Hipotiroidismo subclínico, probablemente por litio. En población general con TSH &lt; 10 suele observarse, pero en depresión bipolar activa muchos expertos indican levotiroxina. Pedir anti-TPO.</p><label class="mastered"><input type="checkbox" data-store="q-2-11"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-12"><summary><span class="qnum">2.12</span><span class="qtext">¿Tiene síndrome metabólico?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Sí: triglicéridos 190, HDL 42, PA elevada y glucemia 108; perímetro 86 cm (&gt; 80 cm, corte IDF para latinoamericanas). Estatina, HbA1c y cautela con antipsicóticos.</p><label class="mastered"><input type="checkbox" data-store="q-2-12"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-13"><summary><span class="qnum">2.13</span><span class="qtext">¿Qué hace con la DEXA de −2,6?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Osteoporosis. Calcio, vitamina D, PTH, FRAX, alendronato (TFG &gt; 35), odontología, prevención de caídas, cautela con ICS y sedantes.</p><label class="mastered"><input type="checkbox" data-store="q-2-13"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-14"><summary><span class="qnum">2.14</span><span class="qtext">Interprete PHQ-9 16, GAD-7 12, Fagerström 8 y Morisky-Green 1/4.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Depresión moderadamente grave; ansiedad moderada; dependencia alta a la nicotina; mala adherencia (solo 4/4 es adherente).</p><label class="mastered"><input type="checkbox" data-store="q-2-14"> La domino</label></div></details>
-<details class="qa" data-level="2" id="q-2-15"><summary><span class="qnum">2.15</span><span class="qtext">¿Cuál es su meta de presión arterial y qué cambiaría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>158/94 = HTA grado 1 (ESH). Meta &lt; 130/80 si se tolera. Adherencia; con litio, vigilar el losartán o cambiar a amlodipino; evitar tiazidas.</p><label class="mastered"><input type="checkbox" data-store="q-2-15"> La domino</label></div></details>
+<details class="qa lv2" id="q-2-1"><summary><span class="qnum">2.1</span><span class="qtext">¿Qué paraclínicos pediría en la primera consulta y por qué?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Espirometría posbroncodilatador, gases arteriales, Rx de tórax, hemograma con eosinófilos, alfa-1 antitripsina, litemia, TSH, creatinina, sodio y calcio, glucemia, HbA1c, lípidos, uroanálisis y albuminuria, EKG y DEXA. Escalas: C-SSRS, PHQ-9, MDQ, YMRS, mMRC, CAT, Fagerström.</p><label class="mastered"><input type="checkbox" data-store="q-2-1"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-2"><summary><span class="qnum">2.2</span><span class="qtext">¿En qué estadio GOLD y grupo está?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>VEF₁/CVF 0,58 confirma obstrucción; VEF₁ 46 % = GOLD 3. Con 2 exacerbaciones (1 hospitalizada), mMRC 3 y CAT 24: grupo E.</p><label class="mastered"><input type="checkbox" data-store="q-2-2"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-3"><summary><span class="qnum">2.3</span><span class="qtext">¿Qué tratamiento inhalado indicaría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>LABA + LAMA en un solo dispositivo, más salbutamol de rescate. La triple terapia depende de los eosinófilos (≥ 300/µL la favorece; &lt; 100/µL la desaconseja). No ICS a ciegas: neumonía y osteoporosis.</p><label class="mastered"><input type="checkbox" data-store="q-2-3"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-4"><summary><span class="qnum">2.4</span><span class="qtext">Interprete sus gases arteriales.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>pH 7,42, PaCO₂ 44, HCO₃⁻ 27: equilibrio normal. PaO₂ 62: hipoxemia leve sin hipercapnia, a interpretar con la altitud de Medellín.</p><label class="mastered"><input type="checkbox" data-store="q-2-4"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-5"><summary><span class="qnum">2.5</span><span class="qtext">¿Necesita oxígeno domiciliario?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Hoy no: no tiene PaO₂ ≤ 55 ni SatO₂ ≤ 88 %, ni PaO₂ 55–60 con Hto &gt; 55 %, edema o hipertensión pulmonar. Repetir en fase estable y buscar desaturación nocturna y con el esfuerzo.</p><label class="mastered"><input type="checkbox" data-store="q-2-5"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-6"><summary><span class="qnum">2.6</span><span class="qtext">¿Por qué tiene poliglobulia y qué haría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Por hipoxemia crónica y carboxihemoglobina del tabaco. Dejar de fumar, corregir la hipoxemia si cumple criterios, buscar apnea, ecocardiograma. Sin flebotomía: Hto &lt; 55 %.</p><label class="mastered"><input type="checkbox" data-store="q-2-6"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-7"><summary><span class="qnum">2.7</span><span class="qtext">¿Por qué es depresión bipolar y no unipolar?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Por la manía previa hospitalizada (TAB I), las temporadas «sin dormir», el MDQ positivo y la carga familiar. Cualquier episodio depresivo en TAB I es bipolar por definición.</p><label class="mastered"><input type="checkbox" data-store="q-2-7"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-8"><summary><span class="qnum">2.8</span><span class="qtext">¿Cuál es su riesgo suicida y qué hace hoy?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Moderado: ideación activa inespecífica sin método, intención ni plan, con muchos factores de riesgo y algunos protectores. Hoy: plan de seguridad, restricción de medios, líneas de ayuda, control en una semana, psiquiatría prioritaria.</p><label class="mastered"><input type="checkbox" data-store="q-2-8"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-9"><summary><span class="qnum">2.9</span><span class="qtext">Interprete la litemia de 0,4 mEq/L y el temblor.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Subterapéutica: sugiere toma intermitente. El temblor puede deberse al litio residual, al salbutamol, a la nicotina, a la ansiedad o a un temblor fisiológico exacerbado.</p><label class="mastered"><input type="checkbox" data-store="q-2-9"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-10"><summary><span class="qnum">2.10</span><span class="qtext">¿Qué significa la TFG de 52 para el litio?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>ERC probable G3a. El litio se elimina por el riñón y el losartán lo aumenta. Si se reinicia: dosis menor, meta 0,6–0,8, monitoreo frecuente, sin AINE ni tiazidas.</p><label class="mastered"><input type="checkbox" data-store="q-2-10"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-11"><summary><span class="qnum">2.11</span><span class="qtext">¿Trataría la TSH de 8,9?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Hipotiroidismo subclínico, probablemente por litio. En población general con TSH &lt; 10 suele observarse, pero en depresión bipolar activa muchos expertos indican levotiroxina. Pedir anti-TPO.</p><label class="mastered"><input type="checkbox" data-store="q-2-11"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-12"><summary><span class="qnum">2.12</span><span class="qtext">¿Tiene síndrome metabólico?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Sí: triglicéridos 190, HDL 42, PA elevada y glucemia 108; perímetro 86 cm (&gt; 80 cm, corte IDF para latinoamericanas). Estatina, HbA1c y cautela con antipsicóticos.</p><label class="mastered"><input type="checkbox" data-store="q-2-12"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-13"><summary><span class="qnum">2.13</span><span class="qtext">¿Qué hace con la DEXA de −2,6?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Osteoporosis. Calcio, vitamina D, PTH, FRAX, alendronato (TFG &gt; 35), odontología, prevención de caídas, cautela con ICS y sedantes.</p><label class="mastered"><input type="checkbox" data-store="q-2-13"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-14"><summary><span class="qnum">2.14</span><span class="qtext">Interprete PHQ-9 16, GAD-7 12, Fagerström 8 y Morisky-Green 1/4.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Depresión moderadamente grave; ansiedad moderada; dependencia alta a la nicotina; mala adherencia (solo 4/4 es adherente).</p><label class="mastered"><input type="checkbox" data-store="q-2-14"> La domino</label></div></details>
+
+<details class="qa lv2" id="q-2-15"><summary><span class="qnum">2.15</span><span class="qtext">¿Cuál es su meta de presión arterial y qué cambiaría?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>158/94 = HTA grado 1 (ESH). Meta &lt; 130/80 si se tolera. Adherencia; con litio, vigilar el losartán o cambiar a amlodipino; evitar tiazidas.</p><label class="mastered"><input type="checkbox" data-store="q-2-15"> La domino</label></div></details>
+
 <h2 id="p-n3">Nivel 3 · Integración biopsicosocial</h2>
-<details class="qa" data-level="3" id="q-3-1"><summary><span class="qnum">3.1</span><span class="qtext">¿Por qué se dice que el tabaco es el «nodo» del caso?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Actúa como conducta (regulación emocional), causa (EPOC, poliglobulia, osteoporosis, riesgo CV), modificador farmacológico (induce CYP1A2) y problema familiar (humo para el nieto). Tratarlo exige tratar el ánimo.</p><label class="mastered"><input type="checkbox" data-store="q-3-1"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-2"><summary><span class="qnum">3.2</span><span class="qtext">¿Cómo se influyen la EPOC y la depresión?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>En ambos sentidos. La disnea limita, aísla y quita roles; la depresión reduce la adherencia, aumenta el tabaco y el sedentarismo, y se asocia con más exacerbaciones y mortalidad. Ansiedad y disnea forman un círculo.</p><label class="mastered"><input type="checkbox" data-store="q-3-2"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-3"><summary><span class="qnum">3.3</span><span class="qtext">¿Cómo distinguiría disnea orgánica de ansiedad?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Datos objetivos (SatO₂, FR, accesorios, sibilancias, espirometría, gases: la ansiedad pura da hipocapnia, no hipoxemia) y síntomas de pánico. En ella coexisten; atribuir la disnea a «nervios» es un error peligroso.</p><label class="mastered"><input type="checkbox" data-store="q-3-3"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-4"><summary><span class="qnum">3.4</span><span class="qtext">Priorice los problemas y justifique.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>1) Riesgo suicida. 2) Estabilidad respiratoria. 3) Episodio depresivo bipolar, que condiciona la adherencia. 4) EPOC y cesación. 5) Comorbilidades. En paralelo desde el día 1: reafiliación y apoyo social.</p><label class="mastered"><input type="checkbox" data-store="q-3-4"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-5"><summary><span class="qnum">3.5</span><span class="qtext">Explique el abandono del litio desde lo biológico, lo psicológico y lo social.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Biológico: temblor, embotamiento, hipotiroidismo. Psicológico: pérdida de energía, poca conciencia de enfermedad, desesperanza. Social: estigma, baja escolaridad, entrega intermitente, litemias lentas, cuidado. «Barreras» orienta mejor que «mala adherencia».</p><label class="mastered"><input type="checkbox" data-store="q-3-5"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-6"><summary><span class="qnum">3.6</span><span class="qtext">¿Cómo cambian los resultados de la sesión 2 la elección del estabilizador?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TFG 52 y losartán aumentan la toxicidad del litio; el síndrome metabólico penaliza quetiapina y olanzapina; la osteoporosis agrava las caídas por sedación; el QTc 440 permite fármacos que lo prolongan con vigilancia. No hay opción perfecta.</p><label class="mastered"><input type="checkbox" data-store="q-3-6"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-7"><summary><span class="qnum">3.7</span><span class="qtext">¿Qué relación tienen el litio, el riñón, la tiroides, la paratiroides y el hueso?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El litio puede causar hipotiroidismo, ERC, diabetes insípida nefrogénica e hiperparatiroidismo con hipercalcemia, que empeora ánimo y hueso. Pedir calcio y PTH antes de atribuir la osteoporosis solo a menopausia y tabaco.</p><label class="mastered"><input type="checkbox" data-store="q-3-7"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-8"><summary><span class="qnum">3.8</span><span class="qtext">¿Cómo influye la carga de cuidado en su salud?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Duerme poco, no asiste a controles ni rehabilitación, no tiene relevo, fuma como pausa, come mal. Sesgo de género. Sin relevo para la madre, el plan fracasa.</p><label class="mastered"><input type="checkbox" data-store="q-3-8"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-9"><summary><span class="qnum">3.9</span><span class="qtext">¿Por qué es relevante la leña en una mujer con EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El humo de biomasa es causa principal de EPOC en mujeres rurales latinoamericanas. Presentarla solo como «fumadora» la culpabiliza e invisibiliza una exposición ligada a pobreza y rol doméstico.</p><label class="mastered"><input type="checkbox" data-store="q-3-9"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-10"><summary><span class="qnum">3.10</span><span class="qtext">Diseñe un plan de cesación compatible con su TAB.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Entrevista motivacional (la tos del nieto), fecha acordada, reemplazo con nicotina combinado o vareniclina con vigilancia, evitar bupropión sin estabilizador, sustitutos para calmarse, menos café, fumar fuera como meta intermedia, seguimiento.</p><label class="mastered"><input type="checkbox" data-store="q-3-10"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-11"><summary><span class="qnum">3.11</span><span class="qtext">¿Cómo involucraría a la hija sin romper la confidencialidad?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Pedir permiso para compartir lo necesario y explicar para qué. Ante riesgo vital, la protección de la vida justifica involucrar a la familia en el plan de seguridad. Preguntarle también cómo está.</p><label class="mastered"><input type="checkbox" data-store="q-3-11"> La domino</label></div></details>
-<details class="qa" data-level="3" id="q-3-12"><summary><span class="qnum">3.12</span><span class="qtext">Proponga metas medibles para 3 meses.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Sin ideación activa; PHQ-9 −50 %; sin exacerbaciones; CAT &lt; 20; técnica inhalatoria correcta; no fumar dentro de casa como mínimo; PA &lt; 130/80; afiliación activa; relevo para la madre.</p><label class="mastered"><input type="checkbox" data-store="q-3-12"> La domino</label></div></details>
+<details class="qa lv3" id="q-3-1"><summary><span class="qnum">3.1</span><span class="qtext">¿Por qué se dice que el tabaco es el «nodo» del caso?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Actúa como conducta (regulación emocional), causa (EPOC, poliglobulia, osteoporosis, riesgo CV), modificador farmacológico (induce CYP1A2) y problema familiar (humo para el nieto). Tratarlo exige tratar el ánimo.</p><label class="mastered"><input type="checkbox" data-store="q-3-1"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-2"><summary><span class="qnum">3.2</span><span class="qtext">¿Cómo se influyen la EPOC y la depresión?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>En ambos sentidos. La disnea limita, aísla y quita roles; la depresión reduce la adherencia, aumenta el tabaco y el sedentarismo, y se asocia con más exacerbaciones y mortalidad. Ansiedad y disnea forman un círculo.</p><label class="mastered"><input type="checkbox" data-store="q-3-2"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-3"><summary><span class="qnum">3.3</span><span class="qtext">¿Cómo distinguiría disnea orgánica de ansiedad?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Datos objetivos (SatO₂, FR, accesorios, sibilancias, espirometría, gases: la ansiedad pura da hipocapnia, no hipoxemia) y síntomas de pánico. En ella coexisten; atribuir la disnea a «nervios» es un error peligroso.</p><label class="mastered"><input type="checkbox" data-store="q-3-3"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-4"><summary><span class="qnum">3.4</span><span class="qtext">Priorice los problemas y justifique.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>1) Riesgo suicida. 2) Estabilidad respiratoria. 3) Episodio depresivo bipolar, que condiciona la adherencia. 4) EPOC y cesación. 5) Comorbilidades. En paralelo desde el día 1: reafiliación y apoyo social.</p><label class="mastered"><input type="checkbox" data-store="q-3-4"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-5"><summary><span class="qnum">3.5</span><span class="qtext">Explique el abandono del litio desde lo biológico, lo psicológico y lo social.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Biológico: temblor, embotamiento, hipotiroidismo. Psicológico: pérdida de energía, poca conciencia de enfermedad, desesperanza. Social: estigma, baja escolaridad, entrega intermitente, litemias lentas, cuidado. «Barreras» orienta mejor que «mala adherencia».</p><label class="mastered"><input type="checkbox" data-store="q-3-5"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-6"><summary><span class="qnum">3.6</span><span class="qtext">¿Cómo cambian los resultados de la sesión 2 la elección del estabilizador?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>TFG 52 y losartán aumentan la toxicidad del litio; el síndrome metabólico penaliza quetiapina y olanzapina; la osteoporosis agrava las caídas por sedación; el QTc 440 permite fármacos que lo prolongan con vigilancia. No hay opción perfecta.</p><label class="mastered"><input type="checkbox" data-store="q-3-6"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-7"><summary><span class="qnum">3.7</span><span class="qtext">¿Qué relación tienen el litio, el riñón, la tiroides, la paratiroides y el hueso?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El litio puede causar hipotiroidismo, ERC, diabetes insípida nefrogénica e hiperparatiroidismo con hipercalcemia, que empeora ánimo y hueso. Pedir calcio y PTH antes de atribuir la osteoporosis solo a menopausia y tabaco.</p><label class="mastered"><input type="checkbox" data-store="q-3-7"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-8"><summary><span class="qnum">3.8</span><span class="qtext">¿Cómo influye la carga de cuidado en su salud?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Duerme poco, no asiste a controles ni rehabilitación, no tiene relevo, fuma como pausa, come mal. Sesgo de género. Sin relevo para la madre, el plan fracasa.</p><label class="mastered"><input type="checkbox" data-store="q-3-8"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-9"><summary><span class="qnum">3.9</span><span class="qtext">¿Por qué es relevante la leña en una mujer con EPOC?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>El humo de biomasa es causa principal de EPOC en mujeres rurales latinoamericanas. Presentarla solo como «fumadora» la culpabiliza e invisibiliza una exposición ligada a pobreza y rol doméstico.</p><label class="mastered"><input type="checkbox" data-store="q-3-9"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-10"><summary><span class="qnum">3.10</span><span class="qtext">Diseñe un plan de cesación compatible con su TAB.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Entrevista motivacional (la tos del nieto), fecha acordada, reemplazo con nicotina combinado o vareniclina con vigilancia, evitar bupropión sin estabilizador, sustitutos para calmarse, menos café, fumar fuera como meta intermedia, seguimiento.</p><label class="mastered"><input type="checkbox" data-store="q-3-10"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-11"><summary><span class="qnum">3.11</span><span class="qtext">¿Cómo involucraría a la hija sin romper la confidencialidad?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Pedir permiso para compartir lo necesario y explicar para qué. Ante riesgo vital, la protección de la vida justifica involucrar a la familia en el plan de seguridad. Preguntarle también cómo está.</p><label class="mastered"><input type="checkbox" data-store="q-3-11"> La domino</label></div></details>
+
+<details class="qa lv3" id="q-3-12"><summary><span class="qnum">3.12</span><span class="qtext">Proponga metas medibles para 3 meses.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Sin ideación activa; PHQ-9 −50 %; sin exacerbaciones; CAT &lt; 20; técnica inhalatoria correcta; no fumar dentro de casa como mínimo; PA &lt; 130/80; afiliación activa; relevo para la madre.</p><label class="mastered"><input type="checkbox" data-store="q-3-12"> La domino</label></div></details>
+
 <h2 id="p-n4">Nivel 4 · Pensamiento crítico, ética y sistema</h2>
-<details class="qa" data-level="4" id="q-4-1"><summary><span class="qnum">4.1</span><span class="qtext">¿Son aplicables las recomendaciones de GOLD a Doña Blanca?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>En parte. La evidencia viene sobre todo de países de altos ingresos, hombres fumadores y nivel del mar; hay menos datos sobre biomasa, mujeres, altitud y pobreza. El tratamiento ideal no está disponible. GOLD 2027 reconoce estos retos globales.</p><label class="mastered"><input type="checkbox" data-store="q-4-1"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-2"><summary><span class="qnum">4.2</span><span class="qtext">¿Qué supuesto esconde «abandono terapéutico»?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Que la responsabilidad es de la paciente. Aquí la EPS no entrega, las litemias tardan meses y la afiliación está vencida. «Interrupción por barreras» cambia el plan: de regañar a remover obstáculos.</p><label class="mastered"><input type="checkbox" data-store="q-4-2"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-3"><summary><span class="qnum">4.3</span><span class="qtext">¿Tiene capacidad para decidir? ¿Puede rechazar el tratamiento?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Se evalúa por decisión: comprender, apreciar, razonar, expresar. La depresión no anula la capacidad, pero la desesperanza puede distorsionar la apreciación. Si es capaz, puede rechazar; el médico negocia. La atención involuntaria es para riesgo inminente sin capacidad.</p><label class="mastered"><input type="checkbox" data-store="q-4-3"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-4"><summary><span class="qnum">4.4</span><span class="qtext">Si se niega a dejar de fumar, ¿qué hace?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Respetar sin abandonar: reducción de daños, conversación abierta y tratamiento del ánimo. Exigir abstinencia como condición de atención sería inaceptable.</p><label class="mastered"><input type="checkbox" data-store="q-4-4"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-5"><summary><span class="qnum">4.5</span><span class="qtext">¿Es ético reiniciar el litio sin poder monitorearlo bien?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Dilema entre beneficencia (antisuicida, hermano suicida) y no maleficencia (toxicidad). Salidas: litemias prioritarias como condición, otra opción mientras tanto, o decisión explícita con ella y psiquiatría. Lo inaceptable es no decidir.</p><label class="mastered"><input type="checkbox" data-store="q-4-5"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-6"><summary><span class="qnum">4.6</span><span class="qtext">¿Hasta dónde llega la responsabilidad del médico frente al sistema?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Documentar barreras, solicitar autorizaciones y MIPRES, orientar en tutela o petición, activar trabajo social, coordinar con la comunidad. Abogacía sin paternalismo.</p><label class="mastered"><input type="checkbox" data-store="q-4-6"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-7"><summary><span class="qnum">4.7</span><span class="qtext">¿Cómo reproduce el sistema el estigma?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Separando lo físico de lo mental, con psiquiatría a 3 meses, atribuyendo todo a «nervios», con registros que etiquetan y consultas sin privacidad. La paciente aprende a minimizar.</p><label class="mastered"><input type="checkbox" data-store="q-4-7"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-8"><summary><span class="qnum">4.8</span><span class="qtext">Aplique la interseccionalidad al caso.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Ser mujer, pobre, rural, poco escolarizada, con enfermedad mental y cuidadora a la vez no es una suma: cada condición agrava a las otras (escolaridad e inhaladores, género y cuidado, enfermedad mental y estigma, pobreza y trabajo enferma), cruzado con su biografía.</p><label class="mastered"><input type="checkbox" data-store="q-4-8"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-9"><summary><span class="qnum">4.9</span><span class="qtext">¿Qué no sabemos y qué vacíos tiene la evidencia?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Del caso: eosinófilos, anti-TPO, calcio, PTH, albuminuria, apnea, la hija, la opinión de la paciente. De la evidencia: pocos ensayos en TAB + EPOC, biomasa, altitud, estabilizadores en ERC y cesación en TAB en Colombia.</p><label class="mastered"><input type="checkbox" data-store="q-4-9"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-10"><summary><span class="qnum">4.10</span><span class="qtext">¿Qué obligación tiene el equipo con el nieto?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Es un nuevo sujeto de atención: valoración pediátrica y protección del humo. Protegerlo sin culpabilizar implica apoyar a toda la familia.</p><label class="mastered"><input type="checkbox" data-store="q-4-10"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-11"><summary><span class="qnum">4.11</span><span class="qtext">¿La pregunta orientadora es solo médica?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>«Integralmente» supera al médico: trabajo social, salud mental comunitaria, cuidado, vivienda, alimentación. Reformulación: ¿qué puede hacer el primer nivel, con quién se articula y qué depende del sistema?</p><label class="mastered"><input type="checkbox" data-store="q-4-11"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-12"><summary><span class="qnum">4.12</span><span class="qtext">Estaba «afiliada» y luego «vencida». ¿Qué enseña?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Que la historia clínica registra lo que se pregunta y lo que el sistema supone; que la visita domiciliaria revela otra realidad; y que lo administrativo tiene efectos clínicos.</p><label class="mastered"><input type="checkbox" data-store="q-4-12"> La domino</label></div></details>
-<details class="qa" data-level="4" id="q-4-13"><summary><span class="qnum">4.13</span><span class="qtext">Si el sistema funcionara perfectamente, ¿estaría sana?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Seguiría enferma pero mejor controlada. El contrafactual separa enfermedad de inequidad evitable: diagnóstico tardío, exacerbaciones por falta de inhaladores y recaída por falta de litio son en gran parte evitables.</p><label class="mastered"><input type="checkbox" data-store="q-4-13"> La domino</label></div></details>
+<details class="qa lv4" id="q-4-1"><summary><span class="qnum">4.1</span><span class="qtext">¿Son aplicables las recomendaciones de GOLD a Doña Blanca?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>En parte. La evidencia viene sobre todo de países de altos ingresos, hombres fumadores y nivel del mar; hay menos datos sobre biomasa, mujeres, altitud y pobreza. El tratamiento ideal no está disponible. GOLD 2027 reconoce estos retos globales.</p><label class="mastered"><input type="checkbox" data-store="q-4-1"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-2"><summary><span class="qnum">4.2</span><span class="qtext">¿Qué supuesto esconde «abandono terapéutico»?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Que la responsabilidad es de la paciente. Aquí la EPS no entrega, las litemias tardan meses y la afiliación está vencida. «Interrupción por barreras» cambia el plan: de regañar a remover obstáculos.</p><label class="mastered"><input type="checkbox" data-store="q-4-2"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-3"><summary><span class="qnum">4.3</span><span class="qtext">¿Tiene capacidad para decidir? ¿Puede rechazar el tratamiento?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Se evalúa por decisión: comprender, apreciar, razonar, expresar. La depresión no anula la capacidad, pero la desesperanza puede distorsionar la apreciación. Si es capaz, puede rechazar; el médico negocia. La atención involuntaria es para riesgo inminente sin capacidad.</p><label class="mastered"><input type="checkbox" data-store="q-4-3"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-4"><summary><span class="qnum">4.4</span><span class="qtext">Si se niega a dejar de fumar, ¿qué hace?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Respetar sin abandonar: reducción de daños, conversación abierta y tratamiento del ánimo. Exigir abstinencia como condición de atención sería inaceptable.</p><label class="mastered"><input type="checkbox" data-store="q-4-4"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-5"><summary><span class="qnum">4.5</span><span class="qtext">¿Es ético reiniciar el litio sin poder monitorearlo bien?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Dilema entre beneficencia (antisuicida, hermano suicida) y no maleficencia (toxicidad). Salidas: litemias prioritarias como condición, otra opción mientras tanto, o decisión explícita con ella y psiquiatría. Lo inaceptable es no decidir.</p><label class="mastered"><input type="checkbox" data-store="q-4-5"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-6"><summary><span class="qnum">4.6</span><span class="qtext">¿Hasta dónde llega la responsabilidad del médico frente al sistema?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Documentar barreras, solicitar autorizaciones y MIPRES, orientar en tutela o petición, activar trabajo social, coordinar con la comunidad. Abogacía sin paternalismo.</p><label class="mastered"><input type="checkbox" data-store="q-4-6"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-7"><summary><span class="qnum">4.7</span><span class="qtext">¿Cómo reproduce el sistema el estigma?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Separando lo físico de lo mental, con psiquiatría a 3 meses, atribuyendo todo a «nervios», con registros que etiquetan y consultas sin privacidad. La paciente aprende a minimizar.</p><label class="mastered"><input type="checkbox" data-store="q-4-7"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-8"><summary><span class="qnum">4.8</span><span class="qtext">Aplique la interseccionalidad al caso.</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Ser mujer, pobre, rural, poco escolarizada, con enfermedad mental y cuidadora a la vez no es una suma: cada condición agrava a las otras (escolaridad e inhaladores, género y cuidado, enfermedad mental y estigma, pobreza y trabajo enferma), cruzado con su biografía.</p><label class="mastered"><input type="checkbox" data-store="q-4-8"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-9"><summary><span class="qnum">4.9</span><span class="qtext">¿Qué no sabemos y qué vacíos tiene la evidencia?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Del caso: eosinófilos, anti-TPO, calcio, PTH, albuminuria, apnea, la hija, la opinión de la paciente. De la evidencia: pocos ensayos en TAB + EPOC, biomasa, altitud, estabilizadores en ERC y cesación en TAB en Colombia.</p><label class="mastered"><input type="checkbox" data-store="q-4-9"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-10"><summary><span class="qnum">4.10</span><span class="qtext">¿Qué obligación tiene el equipo con el nieto?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Es un nuevo sujeto de atención: valoración pediátrica y protección del humo. Protegerlo sin culpabilizar implica apoyar a toda la familia.</p><label class="mastered"><input type="checkbox" data-store="q-4-10"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-11"><summary><span class="qnum">4.11</span><span class="qtext">¿La pregunta orientadora es solo médica?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>«Integralmente» supera al médico: trabajo social, salud mental comunitaria, cuidado, vivienda, alimentación. Reformulación: ¿qué puede hacer el primer nivel, con quién se articula y qué depende del sistema?</p><label class="mastered"><input type="checkbox" data-store="q-4-11"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-12"><summary><span class="qnum">4.12</span><span class="qtext">Estaba «afiliada» y luego «vencida». ¿Qué enseña?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Que la historia clínica registra lo que se pregunta y lo que el sistema supone; que la visita domiciliaria revela otra realidad; y que lo administrativo tiene efectos clínicos.</p><label class="mastered"><input type="checkbox" data-store="q-4-12"> La domino</label></div></details>
+
+<details class="qa lv4" id="q-4-13"><summary><span class="qnum">4.13</span><span class="qtext">Si el sistema funcionara perfectamente, ¿estaría sana?</span><span class="qhint">Ver respuesta</span></summary><div class="qbody"><p>Seguiría enferma pero mejor controlada. El contrafactual separa enfermedad de inequidad evitable: diagnóstico tardío, exacerbaciones por falta de inhaladores y recaída por falta de litio son en gran parte evitables.</p><label class="mastered"><input type="checkbox" data-store="q-4-13"> La domino</label></div></details>
+
 <h2 id="p-trampa">Preguntas trampa</h2>
 <p>El tutor puede plantear afirmaciones incorrectas; corregirlas con argumentos es pensamiento crítico.</p>
 <div class="table-wrap"><table>
@@ -2361,7 +2872,7 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 </tr>
 </tbody>
 </table></div></div></section>
-<section class="part slate" id="fichas"><header class="parthead"><h1>Fichas de repaso rápido</h1><p>Escalas, valores, fórmulas, fármacos y glosario</p></header><div class="prose"><h2 id="f-escalas">Escalas del caso</h2>
+<section class="part slate" id="fichas" data-part="fichas"><header class="opener"><div class="opnum">07</div><div class="optext"><svg class="ic op" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="11" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v9"/></svg><h1>Fichas de repaso rápido</h1><p>Escalas, valores, fórmulas, fármacos y glosario</p></div></header><div class="prose"><h2 id="f-escalas">Escalas del caso</h2>
 <p>Todas las escalas del caso con sus puntos de corte habituales y lo que significa el puntaje de Doña Blanca (sesión 2). Los cortes varían entre versiones validadas: cita la que uses.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -2837,46 +3348,68 @@ footer.foot{max-width:1180px;margin:0 auto;padding:28px 24px 60px;border-top:1px
 </table></div></div></section>
   </main>
 </div>
-<footer class="foot">Material de estudio para el ABP. Las dosis y criterios son orientativos para la discusión académica: verifícalos en las guías vigentes. Línea de salud mental: 192 opción 4 (nacional) y Línea Amiga 106 (Medellín).</footer>
-<button class="menu-btn" id="menuBtn" type="button" aria-controls="side" aria-expanded="false">Índice</button>
+<footer class="foot">Guía de estudio para tu ABP. Las dosis y criterios son orientativos para la discusión académica: verifícalos en las guías vigentes. Si tú o alguien cercano lo necesita: línea de salud mental 192 opción 4 (nacional) y Línea Amiga 106 (Medellín).</footer>
+<button class="menu-btn" id="menuBtn" type="button" aria-controls="side" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Índice</button>
+<button class="totop" id="totop" type="button" aria-label="Volver arriba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 <script>
 (function(){
-  var store = {
-    get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
-    set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}
-  };
+  var S={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
   var P='abp-dbn:';
-  document.querySelectorAll('input[data-store]').forEach(function(cb){
-    if(store.get(P+cb.dataset.store)==='1'){cb.checked=true}
-    cb.addEventListener('change',function(){store.set(P+cb.dataset.store,cb.checked?'1':'0');sync()});
-  });
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  $$('input[type=checkbox][data-store]').forEach(function(cb){if(S.get(P+cb.dataset.store)==='1')cb.checked=true;cb.addEventListener('change',function(){S.set(P+cb.dataset.store,cb.checked?'1':'0');sync()})});
+  $$('textarea[data-store],input[type=text][data-store],select[data-store]').forEach(function(el){var v=S.get(P+el.dataset.store);if(v!==null)el.value=v;['input','change'].forEach(function(ev){el.addEventListener(ev,function(){S.set(P+el.dataset.store,el.value);sync()})})});
+  function grow(el){el.style.height='auto';el.style.height=(el.scrollHeight+4)+'px'}
+  $$('.field textarea,.eval textarea').forEach(function(el){grow(el);el.addEventListener('input',function(){grow(el)})});
+  window.addEventListener('load',function(){$$('.field textarea,.eval textarea').forEach(grow)});
+  function nota(){var s=0,c=0;$$('.eval select').forEach(function(x){if(x.value){s+=+x.value;c++}});var n=$('#nota');if(n)n.textContent=c===5?(s/20*5).toFixed(2).replace('.',','):'—'}
   function sync(){
-    var qs=document.querySelectorAll('details.qa'), n=0;
-    qs.forEach(function(d){var c=d.querySelector('.mastered input');var on=c&&c.checked;d.classList.toggle('done',on);if(on)n++});
-    document.getElementById('pcount').textContent=n;
-    document.getElementById('pbar').style.width=(qs.length?100*n/qs.length:0)+'%';
+    var qs=$$('details.qa'),n=0;qs.forEach(function(d){var c=$('.mastered input',d);var on=c&&c.checked;d.classList.toggle('done',on);if(on)n++});
+    $('#pcount').textContent=n;$('#pbar').style.width=(qs.length?100*n/qs.length:0)+'%';
+    var tot=0,done=0;
+    $$('.part').forEach(function(p){
+      var items=$$('input[type=checkbox][data-store],textarea[data-store],input[type=text][data-store],select[data-store]',p);
+      var d=items.filter(function(el){return el.type==='checkbox'?el.checked:!!el.value.trim()}).length;
+      tot+=items.length;done+=d;
+      var pct=items.length?100*d/items.length:0;
+      $$('[data-pbar="'+p.dataset.part+'"]').forEach(function(b){b.style.width=pct+'%'});
+    });
+    var pct=tot?Math.round(100*done/tot):0;
+    $('#ringfg').style.strokeDashoffset=314.16*(1-pct/100);$('#ringpct').textContent=pct+'%';
+    nota();
   }
   sync();
-  document.getElementById('openAll').onclick=function(){document.querySelectorAll('details.qa').forEach(function(d){d.open=true})};
-  document.getElementById('closeAll').onclick=function(){document.querySelectorAll('details.qa').forEach(function(d){d.open=false})};
-  document.getElementById('printBtn').onclick=function(){window.print()};
-  var opened=[];
-  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.qa').forEach(function(d){if(!d.open){d.open=true;opened.push(d)}})});
-  window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false})});
-  var root=document.documentElement, saved=store.get(P+'theme');
-  if(saved){root.dataset.theme=saved}
-  document.getElementById('themeBtn').onclick=function(){
-    var dark = root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = dark?'light':'dark'; store.set(P+'theme',root.dataset.theme);
-  };
-  var mb=document.getElementById('menuBtn');
-  mb.onclick=function(){var o=document.body.classList.toggle('nav-open');mb.setAttribute('aria-expanded',o)};
-  document.querySelectorAll('#side a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');mb.setAttribute('aria-expanded','false')})});
-  var links={};document.querySelectorAll('.navpart li a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
-  var fp=document.querySelector('.navpart');if(fp)fp.classList.add('cur');
+  $$('.left[data-count]').forEach(function(el){
+    var t=new Date(el.dataset.count).getTime(),now=Date.now(),d=t-now;
+    if(d<=0){el.textContent='Ya ocurrió';return}
+    var days=Math.floor(d/864e5),hrs=Math.floor(d%864e5/36e5);
+    el.textContent=days>0?('Faltan '+days+(days===1?' día':' días')+' y '+hrs+' h'):('Faltan '+hrs+' h');
+  });
+  /* Marcador */
+  var ses='1';
+  function mload(){$$('.mcount').forEach(function(c){var v=+(S.get(P+'m'+ses+'-'+c.dataset.count)||0);c.textContent=v;c.classList.toggle('zero',v===0)});mmsg()}
+  function mmsg(){var vals=$$('.mcount').map(function(c){return +c.textContent});var tot=vals.reduce(function(a,b){return a+b},0);var zeros=vals.filter(function(v){return v===0}).length;var m=$('#mmsg');if(!m)return;
+    m.textContent=tot===0?'Toca un tipo cada vez que lo hagas.':zeros===0?('¡Participación completa y variada! '+tot+' intervenciones en la sesión '+ses+'.'):(tot+' intervenciones. Te faltan '+zeros+(zeros===1?' tipo':' tipos')+' para una participación completa.')}
+  $$('.mtabs [data-ses]').forEach(function(b){b.onclick=function(){$$('.mtabs [data-ses]').forEach(function(x){x.classList.toggle('on',x===b)});ses=b.dataset.ses;mload()}});
+  $$('.mbtn').forEach(function(b){b.onclick=function(){var k=P+'m'+ses+'-'+b.dataset.type;S.set(k,(+(S.get(k)||0)+1));mload()}});
+  var mr=$('#mreset');if(mr)mr.onclick=function(){$$('.mbtn').forEach(function(b){S.set(P+'m'+ses+'-'+b.dataset.type,0)});mload()};
+  mload();
+  /* Herramientas */
+  $('#openAll').onclick=function(){$$('details.qa').forEach(function(d){d.open=true})};
+  $('#closeAll').onclick=function(){$$('details.qa').forEach(function(d){d.open=false})};
+  $('#printBtn').onclick=function(){window.print()};
+  var opened=[];window.addEventListener('beforeprint',function(){opened=[];$$('details.qa').forEach(function(d){if(!d.open){d.open=true;opened.push(d)}})});window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false})});
+  var root=document.documentElement,saved=S.get(P+'theme');if(saved)root.dataset.theme=saved;
+  $('#themeBtn').onclick=function(){var dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';S.set(P+'theme',root.dataset.theme)};
+  var mb=$('#menuBtn');mb.onclick=function(){var o=document.body.classList.toggle('nav-open');mb.setAttribute('aria-expanded',o)};
+  $$('#side a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');mb.setAttribute('aria-expanded','false')})});
+  var tt=$('#totop');tt.onclick=function(){window.scrollTo({top:0})};
+  var rb=$('#readbar');
+  window.addEventListener('scroll',function(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight);rb.style.width=(p*100)+'%';tt.classList.toggle('show',h.scrollTop>900)},{passive:true});
+  var links={};$$('.navpart li a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  var fp=$('.navpart');if(fp)fp.classList.add('cur');
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.values(links).forEach(function(l){l.classList.remove('on')});var l=links[e.target.id];if(l){l.classList.add('on');document.querySelectorAll('.navpart').forEach(function(p){p.classList.toggle('cur',p.contains(l))})}}})},{rootMargin:'0px 0px -75% 0px'});
-    document.querySelectorAll('.prose h2[id]').forEach(function(h){io.observe(h)});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var l=links[e.target.id];if(!l)return;Object.keys(links).forEach(function(k){links[k].classList.remove('on')});l.classList.add('on');$$('.navpart').forEach(function(p){p.classList.toggle('cur',p.contains(l))})})},{rootMargin:'0px 0px -75% 0px'});
+    $$('.prose h2[id]').forEach(function(h){io.observe(h)});
   }
 })();
 </script>
